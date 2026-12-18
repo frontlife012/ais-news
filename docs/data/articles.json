@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:33:03.555Z",
+ "updatedAt": "2026-12-18T21:53:36.382Z",
  "count": 360,
  "sources": [
   {
@@ -68,6 +68,94 @@
  ],
  "articles": [
   {
+   "id": "3d271759e572180c",
+   "sourceId": "openai",
+   "title": "グーグル・クラウド、ChatGPT WorkのData agentにLooker接続 行単位の権限を維持",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iOTh4cWNqU1N4eDhJMDlhUlNoaERRRGZ3bzZiY2dqSkprUFlQOVM3S0s4MFhfanNkQXhVaGdmbmJkNHBXZXJzZktPX09FXzZQSGdR?oc=5",
+   "publisher": "ビジネス+IT",
+   "date": "2026-12-18T21:45:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "02a49b86d7dc6bf8",
+   "sourceId": "openai",
+   "title": "OpenAIがビデオ対応音声モデル「GPT-Live-1.2」を公開——カメラを見ながら修理・料理・翻訳をリアルタイムでサポート",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdUhicVJENmtYelRkbUFQT0J4OF9zb2V1bGl0UUctb2dEZ3ZNcm1GT2c5UlFNemp1Y3ZVRDFfTzB3VGJsZ3VEVEVrSjdLb2FGUlUya3JrcDJ6Zkg4ZjJZbG9uRXk3Z1FwNzFlc2N3?oc=5",
+   "publisher": "ai.freelance-job.com",
+   "date": "2026-12-18T21:36:47.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "7e995be810fa8179",
+   "sourceId": "openai",
+   "title": "OpenAIの調査、研究者がエージェントの判断を誤認する割合が51％に Codexによる設計判断は16倍に急増",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SUFBlWWFSdk85NVoxaGZ4blhQUExZejl5QjBpcWRtN0pOR2Zid2pkQXJlMlVkaHhTSmpDYVJTR3EzNFNzVUgxOUVKMFJtdzVJMjNCcW5Od21BcEZ2WkQ5ZVBxOFpPZEg0ZV9WcC1FLVIxalFH?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T20:25:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "85c0f80f6e3e81a1",
+   "sourceId": "openai",
+   "title": "OpenAI、研究者はCodexの研究上の判断を追跡しきれていないと判明",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMTBZTTZlTVFPRzlCRktPWjJQTkt2T1JJNjAwZFVWLVlRSTIxVmtTWDVZZVlEaFRjNk5nbWd5V2ZaVkJmVzMtM2xsR29qNl90dS04dkROaU4zM3ExcmU3R2VzbzRjdllXdVd4RTBYS2pTUmI3VGpiaWdWRmNTbk5qVjNQd1FkYjNQakhpQVhMWWVSZTlad1FR?oc=5",
+   "publisher": "Unite.AI",
+   "date": "2026-12-18T20:23:03.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "f98de20770ac5af1",
+   "sourceId": "openai",
+   "title": "ChatGPT Plusが1か月無料に、この特典を実際に受け取れるのは誰か",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3ZvTEg3bmZVcy1ZbEdmdk82eTdzVUJEOVdicDdYaGxOVjh1LUNGUV9hZFJaaWhscndYX09Db083MGZsdmpoYWNJWUxxUWVHZ280WThmTlp3T1NFWHJJLVdCZkZmMldKeE8wc1c3bzQ0ZUtNdnZWN3lmWTRhUk5Cei1zaDM1RXhaWHVOQzVybU05ZWh6T3c?oc=5",
+   "publisher": "Pasquale Pillitteri",
+   "date": "2026-12-18T20:04:15.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "b72c4d0d2b0f1e8a",
+   "sourceId": "openai",
+   "title": "OpenAI、音声モデル「GPT-Live-1.2」を発表 ChatGPTでライブ映像と画面共有に対応（ビジネス＋IT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93NTN1bnBvUlBsTk5TVkNwR3FDWDY1QkFNMnBBSWg0V2ViZTY3bFNGQlNyQmxkQTRDa01KZnZuTnRCRnJMSkV4N1ZEUXl3WXlkN3BUdEd3VUI4bGRhNjE4WE1kdEE1aVFERE5BRkR3dUo0UGx4blhfR291MGU2eFk?oc=5",
+   "publisher": "Yahoo!ニュース",
+   "date": "2026-12-18T20:00:07.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "df47df023d66cad3",
+   "sourceId": "openai",
+   "title": "OpenAIのChatGPT音声モード、ライブ映像に対応 15種類の音声を追加",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nMFdmMGZzaWNsMFg5OVc2SnlfMUNreFlwQW1pSGlIWUJtSnVmRXVYdkNZdVp5ejRNekc3WFRhRXZ0am5ZNTIwNS1BelRGU1I1aTg3dnFWNUxNbFFRUEoxMThBRkcyVXBBSC1vWGl6MkxMcHNI?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T16:35:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "f4d37d65e538cf5f",
+   "sourceId": "openai",
+   "title": "ChatGPTをApple Watchで使う、watchOS 26とPlusプランが必要",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdnNYTjBzUXNDM0xxVG9Xd010UFNrcTFlZF9kY1NLMkVDb0d4TFZoYWFYdVFaSGJzVXBHQkhOYlhwbWxOQkpSeFFhUXRsLUp6VGQwSjVBZFp2WGk1TERyQkt5QldpVThiNXA5ZlFVVGcyN05EeEUzTkdoY0tGdy1ZcGZLbWh6SUpO?oc=5",
+   "publisher": "Meteora Web",
+   "date": "2026-12-18T13:45:26.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "b6722ac3a5d79a74",
    "sourceId": "openai",
    "title": "OpenAI、ChatGPT経由で「Dots」エージェントをApple Watchに提供開始",
@@ -88,6 +176,17 @@
    "excerpt": "",
    "image": null,
    "via": "Google News"
+  },
+  {
+   "id": "853420e4c08f3c21",
+   "sourceId": "openai",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "publisher": "openai.com",
+   "date": "2026-12-18T11:30:00.000Z",
+   "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill",
+   "via": "RSS"
   },
   {
    "id": "c3dc2c70c0bfe409",
@@ -112,6 +211,17 @@
    "via": "Google News"
   },
   {
+   "id": "8e20439466036c41",
+   "sourceId": "openai",
+   "title": "freee、ChatGPTで会話しながら確定申告 領収書登録から申告書作成までAI連携",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xSFZRaU1qbFZGWnZ2MWtqYkdNdENuSk1hXzBCMzVRZHkxeUxyTGNVZG5Bckg2ZUd3QVJOaGJUMW5oRDZpSV9LZEgteElOS2R5Q2pIWXVmellHM2JXWFMyeFR5b1YzRkNURnFmRHBmcmFVYXJB?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T10:05:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "8aeb6245a4b6f829",
    "sourceId": "openai",
    "title": "OpenAI、初の公益影響報告書を公表 週間利用者12億人と報告",
@@ -128,6 +238,17 @@
    "title": "あなたと私のChatGPTは違う。パーソナライズが難しくするAIの安全性評価",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16QUYtaHR1dXBWZ2I2ZVpIMDEtVFdGbnl6UkJJcDFLd3lIZzBRNEV4SXFpWmNRdVZ3Skoxbm5ILTBlaGI3RGt3aE9CSmtvM3F4TXRUdw?oc=5",
    "publisher": "ASCII.jp",
+   "date": "2026-12-18T10:00:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "03a24fe9a5e21a86",
+   "sourceId": "openai",
+   "title": "OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JVnZyOVpUTWV6OGtIY21JLWE1WnBNcHdadmtMUWlZRUJteDJ2VXc3WWJqSmpaS3p1cHQycmRYWkdod2JOVWIzT2RDVVZNbWMtaWJtdW1ia2h5bmJEZzZYaDVNdE9qdWxGcmd0WjRsb0ZWdGxnZnhoZDYtN3Q?oc=5",
+   "publisher": "GIGAZINE",
    "date": "2026-12-18T10:00:00.000Z",
    "excerpt": "",
    "image": null,
@@ -156,6 +277,17 @@
    "via": "Google News"
   },
   {
+   "id": "671973ce2294e231",
+   "sourceId": "openai",
+   "title": "OpenAIは「史上最高の企業」になれるのか…グーグル、アンソロピックとの「覇権争い」のゆくえ",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96dURuMEo0aU9Ba0xMV3lUNGFtQUI4ZFRKNVFlbnRBdGs4MEFLYUFsa09aNVhVaFdESF92QmNESnk0RXhtOUpEM19fVm5SR3VMcm9YTlo5ajk?oc=5",
+   "publisher": "現代ビジネス",
+   "date": "2026-12-18T09:17:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "fcad1f8d1d5658d6",
    "sourceId": "openai",
    "title": "freee、ChatGPTと会話しながら帳簿を作れる新機能 「Dots」にも対応",
@@ -176,6 +308,28 @@
    "excerpt": "",
    "image": null,
    "via": "Google News"
+  },
+  {
+   "id": "50ce06f7d59f12e1",
+   "sourceId": "openai",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "publisher": "openai.com",
+   "date": "2026-12-18T08:00:00.000Z",
+   "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&amp;h=900&amp;fit=fill",
+   "via": "RSS"
+  },
+  {
+   "id": "7a6fe0f30b85dea9",
+   "sourceId": "openai",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "publisher": "openai.com",
+   "date": "2026-12-18T08:00:00.000Z",
+   "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill",
+   "via": "RSS"
   },
   {
    "id": "9eef8f8eb00ab89a",
@@ -211,17 +365,6 @@
    "via": "Google News"
   },
   {
-   "id": "87278e2a29e02d24",
-   "sourceId": "openai",
-   "title": "OpenAI、Apple Watch向けChatGPTアプリを提供開始 「Dots」はMacにも対応",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZnJDRVZnRlRRV1pRYS04YXRmX2JwSDIzOVlVMzMzaDVKdG1yd2tHaWZUVFM5VnhKMUUxbEVkdi1ZckZmZFhqVHpNM2FOdTVIZmhhZnV5SFNSUWgya3NtNllUN2hLZkw3eFNKMFYtOHpFdWFCTDgwNEhHalNpQmtVVE1veU9hX3M1aGxkZWp1M0lmWFJjWVR6R3JKaHRqajJaUlUteUFrUTlRbU5SZWJTUDVmbEtvT3VW?oc=5",
-   "publisher": "디지털투데이",
-   "date": "2026-12-18T05:11:13.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
    "id": "af0e307950f5c4f0",
    "sourceId": "openai",
    "title": "なぜOpenAIは年末に優遇策を連発？ ChatGPT広告が急ぐ売上目標の背景",
@@ -244,17 +387,6 @@
    "via": "Google News"
   },
   {
-   "id": "aa905b894afcebc1",
-   "sourceId": "openai",
-   "title": "freee、ChatGPTおよびdots上での2026年分確定申告向け連携機能を本日より順次提供開始",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HcEJ0QUhwX3dza3lybWNWdnZQOUo3SXNnTmY5NkUzZjduNk5oNWc4d0N6akYwZ0hlMkMwZWFBbVpHRUxVbG9fQ2tXOWVLSHFWNFlGZGM1TzRKakxtYW5rSGFZbGpqNzlVVXJKVDlPeU5naW9uZi1MTlNvOA?oc=5",
-   "publisher": "freee株式会社",
-   "date": "2026-12-18T05:04:09.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
    "id": "b19b8fe5157413e3",
    "sourceId": "openai",
    "title": "仕事で使える生成AI実践講座（全4回） ～ChatGPT・Gemini・Copilot・Claudeで学ぶ業務フロー改善術～",
@@ -266,12 +398,12 @@
    "via": "Google News"
   },
   {
-   "id": "53176ccadb0f804b",
+   "id": "4725fa48e7a8f568",
    "sourceId": "openai",
-   "title": "ChatGPTやClaudeでつくったWebサイトを公開。SKAELが外部AIと連携",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lNVl2UmM3NkUzU25YWkFYS0RsOHdmSTc3SXRjTkVQZXd1ODhpY2Q0QTBTTWRDdnl6RVczNkprOHFNQ09kVDQ1OERBeEluNV80Z0xIUTJsdXNzYXhRcEZJ?oc=5",
-   "publisher": "株式会社マイナビ",
-   "date": "2026-12-18T04:00:53.000Z",
+   "title": "米ニューズウィークがオープンAI提訴 「AI学習」の著作権侵害巡りメディア初の集団訴訟へ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tMDJUckdxZ1NDeFd6MkpFT09YYXhuS1FhSVBqNEFlYnRFOENVM2xuaTNpbTVGcFpsaEJuZGVtQkZ0ZlpMamR6TmFCNWR1MTFlZ3JjN1dqSEZETGFiZmM3ZUg2V2g2UFV0elZHUg?oc=5",
+   "publisher": "日本経済新聞",
+   "date": "2026-12-18T03:34:10.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -354,26 +486,15 @@
    "via": "Google News"
   },
   {
-   "id": "7d9a0142ba8b30b4",
+   "id": "78e20e66402c2be4",
    "sourceId": "openai",
-   "title": "OpenAI、IPO準備本格化で個人投資家向けIR責任者を募集",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uT2NhaExoY0d4clA3bkVES3BnaWI5eGdDbm5TOWxUZjFja0xyQUVvczVJRjU2SkxHZVZTdDZ3U2xPV3hqaWRkNERTNkJYeF9RSGh5RWE3czdjam9MbERTaDhuUDFzNFRHNnZIZGdoOGxFc0hh?oc=5",
-   "publisher": "BigGo ファイナンス",
-   "date": "2026-12-18T01:25:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "6628d153addf71b1",
-   "sourceId": "openai",
-   "title": "ChatGPTにPayPayのプラグイン クーポンを探して獲得、連携で渡る情報の全体は示されず",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmZENhN2lTX3REQ0hyQzc2S2RKYmttVklKZVh6YTVtTDRsM29td3hKSm9iQ2YtTWdnN2VrbnNYTHRTZE1DQV9fN09vVXZPTGpocWZn?oc=5",
-   "publisher": "innovaTopia",
-   "date": "2026-12-17T23:50:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
+   "title": "Market beyond your means",
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "publisher": "openai.com",
+   "date": "2026-12-18T00:00:00.000Z",
+   "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&amp;h=900&amp;fit=fill",
+   "via": "RSS"
   },
   {
    "id": "85c686f45a80de39",
@@ -387,135 +508,34 @@
    "via": "Google News"
   },
   {
-   "id": "e35ef9883bf3d98d",
-   "sourceId": "openai",
-   "title": "国家サイバー統括室、OpenAIとサイバーセキュリティに関する協力覚書を締結",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WRjdZejBfSEZKSjZXMmZmdGhWOG5FaXJFMDFWUXBTUzRKTXMyZEZZSHd6VWdaR2pnN01IdmF0eVYwdDJ2d084c0U0MDV5Q2VWbEJENW01aFBVQQ?oc=5",
-   "publisher": "JAPANSecuritySummit Update",
-   "date": "2026-12-17T23:03:57.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "295971d4d98e8696",
-   "sourceId": "openai",
-   "title": "OpenAI、利用制限の厳格化が進む中でChatGPTにスプレッドシート機能を追加",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FUzY5VGhTUWlXZ1lsWTRNN3dNVFpZSWs5NHJ5ZXRQRXlyVktpclNRYXhPeG8zUENrWWRGdUkwZG9uMFR3VUVTR0NwRExPLWZ0eFY0S3p0a0NlZUQxRnFxVXgzRXRTMG80ZXdvYkw5NzZxTVE3?oc=5",
-   "publisher": "BigGo ファイナンス",
-   "date": "2026-12-17T22:55:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "42cb44af49a0d155",
-   "sourceId": "openai",
-   "title": "ChatGPTに「Excel」のような表計算機能 数式の編集や複数人での共同作業も",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56VkFDNHFIbmZKZ3ZTeHlEWDZpUTBXenM5MXdOUlplTi1uTC1RNUxEMDBseXIwZm9iNVF4Sk9nYTIwaTYyVW9QWTlOdTNGUjNOdE16Zlp5dGY2T0RULXlqOW1IaDlRckVIQ3BhZEp3?oc=5",
-   "publisher": "au Webポータル",
-   "date": "2026-12-17T22:20:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "5753cd8e7899641d",
-   "sourceId": "openai",
-   "title": "OpenAI「Skydive」が変えるPC操作の常識 スピーディーに声だけで操作できるインターフェースは\"作業の時短\"にとどまらない",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xTGI3eGFKaEtEd0lLZUpfMTU5cmRFaHpPMVV5S3hJZFhvWTlBTDdNS29fN3I4SFd1WVdqcWxwT2RKNmRIWlE5Y0lrQ0lqeS1CbG8td2dUUnV1amxoR1l3VGlIT2VsTFBObTZaQlllVjlaU0pXRmdKYUxXY2s1a0k?oc=5",
-   "publisher": "Yahoo!ニュース",
-   "date": "2026-12-17T22:02:14.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "480afe6d1b7e753e",
-   "sourceId": "openai",
-   "title": "OpenAIの「Skydive」が『リーグ・オブ・レジェンド』の1試合を完走、Riotがアカウントを停止",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ERnFGZDBrRUoyckl2eWZMazB5aVBtQVZILTdXNU8yZXRhMFZMdnRzQWU0QVJFeVdUNUh0UGh4dmRtMkYwb0NHbmRhazMzR3FScFY2cTByaEp6Z1NWdk5WV1FHdExsckdZRXRxanZhazk0NWct?oc=5",
-   "publisher": "BigGo ファイナンス",
-   "date": "2026-12-17T21:25:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "9ec72127694625ae",
-   "sourceId": "openai",
-   "title": "OpenAIが最新のフラッグシップモデル「GPT-6.3 Astra」を発表、Astraシリーズで初めて映像の動きと音声を直接認識",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9TNW9XMThBd24yYTd3eHJSeUlLRTZPRjhJUmdCelpOLXlCd3pOQjdTSG5hWkItQWVGS0ltSUhUUV9kbWpn?oc=5",
-   "publisher": "@DIME アットダイム",
-   "date": "2026-12-17T21:18:34.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "0cd8862c7540883c",
-   "sourceId": "openai",
-   "title": "OpenAIは「史上最高の企業」になれるのか…グーグル、アンソロピックとの「覇権争い」のゆくえ",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yOWs3QnBkZllsdEI5Q1RrVWo4UUF0eFBkeUhNRlVvSTNnRnVwUDJIb1FsbU1tcGRSWUxZaXgzSktpQV9yRnYtazllY3JMVHc?oc=5",
-   "publisher": "現代ビジネス",
-   "date": "2026-12-17T20:09:39.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "3bc77f2db7e8151c",
-   "sourceId": "openai",
-   "title": "なぜ「OpenAI」「Anthropic」は企業導入に弱いのか？ AI6社を比較：ガートナーが徹底分析",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85R0ZHN0JwQmhhOHBRb3kxNXNxWS1pc01IbWF2RVpDMmJoSktvakhBYkROdlo4c3dXRVlWb0pLQjJUNElQazdCaEdzN0oyQVQyMjhUVktDOEJwaW1GOEhNaUhiaUxzZnV2LXNOQkhIYTE?oc=5",
-   "publisher": "TechTargetジャパン",
-   "date": "2026-12-17T20:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "df034ee357fd0724",
-   "sourceId": "openai",
-   "title": "選挙後の世界レポート",
-   "link": "https://openai.com/index/global-post-election-report",
-   "publisher": "openai.com",
-   "date": "2026-12-17T17:00:00.000Z",
-   "excerpt": "OpenAI は、2026 年に有権者が信頼できる情報を見つけるのに ChatGPT がどのように役立ったかをレビューします。このレポートでは、AI の悪用を抑制し、選挙システムを保護する取り組みについて取り上げています。",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&amp;h=900&amp;fit=fill",
-   "via": "RSS",
-   "titleOrig": "Global post-election report",
-   "excerptOrig": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
-  },
-  {
-   "id": "705e25de498ddbae",
-   "sourceId": "openai",
-   "title": "ChatGPTに打ち明けた秘密はどこへ、個人情報蓄積で問われるOpenAIの広告戦略",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13YnRxS19KYV9Fa1lqN3dDYnVDSXpiQVB1NDZGTkJoaGdEUGFxekJqWkkxRFYyUWhKRzFPZDNWeG5aU1ljWERmY0xNTXR5czR5WkFxVXpkdVpIMHNUb3BXUS1MNDkyTUNWUVNPZTZjcm0zY184ZHRn?oc=5",
-   "publisher": "Bloomberg",
-   "date": "2026-12-17T15:21:47.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "b5e9135a0e42ec18",
-   "sourceId": "openai",
-   "title": "PayPayがChatGPTとプラグイン連携 チャット上でクーポンを検索可能に",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jdThNNDg5M3VETmJBdmVzRUVIejJQTG83VGFWVTQwMDZXMWlVaWF5WnhIc3c4Uy1aNDlYdVJ1SVMwdF9SY0RiYmR4NjA5VVhrWWc?oc=5",
-   "publisher": "CNET Japan",
-   "date": "2026-12-17T09:40:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "cf07f2b6d1a35782",
+   "id": "f6f758c97073e91b",
    "sourceId": "anthropic",
-   "title": "Box、Claude向けプラグイン強化 Anthropicと提携拡大（ケータイ Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55RXYyQkgyNmptWFJ6aTB4dksxdnF1NkptSEpXMzJaRXBFVEl5Y3hyc1NaTzJpYUpNc3JHbUxoQlBwMHExcmFiQUh6QnduMmlKbV9hOEp2UnZWa3o3MU9HWWFlZ01UOUhVb0ZVd2pZQmpFNWZXQWNiS1FMRTZEQWc?oc=5",
-   "publisher": "Yahoo!ニュース",
-   "date": "2026-12-18T09:54:00.000Z",
+   "title": "Glean、Claude CodeとCodex向けにモデルの自動ルーティングを追加",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN01mRFcwRUZ4YXRsOTdZc1JfUkpVc0UtRG9YZ0VNcWs1dFdUYVhNbFFOdmI4cjVfSU05MW1OeHhtTXVKVzMtNGt3RG9KbmZpejFTVEUyY2NTaDh0eV90TTZtdnJVelJ5TkZxblo1NDhGblg0QWtLeWVNSUpxTFlyUFg1aHBhWjdkeUJEeF9B?oc=5",
+   "publisher": "Unite.AI",
+   "date": "2026-12-18T21:05:05.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "5a1d010fe50b3e94",
+   "sourceId": "anthropic",
+   "title": "Anthropic株が急騰、Nasdaq-100採用前日に8.4%上昇 - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fWnFLY0R6d2tqajJKeEpyRGowRms1QVhjZi14eXp6VmUxbExtYlYzYi1CbXNmdkE3cDlSNlJIU1ZuTUdoMmZnVkx2YmlvaGFKSWwxcWVWUTNYMWJtZmY4MUN5aW5zSXZHVW9ITGpia25fTmdNRzNn?oc=5",
+   "publisher": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "date": "2026-12-18T20:43:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "14d52aceaaa3036c",
+   "sourceId": "anthropic",
+   "title": "クラスメソッド、Claude Partner Network の正規リセラーとして日本で Amazon Bedrock 経由のClaude を再販",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DVlptN2x6dXBYT0U2NUxFRmN3dlZLdnZNY2l1MUo2cVhDenBtMEw4bmVQdDRXVXBEQ0tDRGlJZ0VRNURvdTJhaTBBWDJBX1p2NVptcHo0anFINDhUWlNCR3FUUjdkSFo3b2hfRGdGWkU4ZlhL?oc=5",
+   "publisher": "Excite エキサイト",
+   "date": "2026-12-18T18:10:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -526,19 +546,107 @@
    "title": "- 人間性",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5",
    "publisher": "Anthropic",
-   "date": "2026-12-18T08:58:24.000Z",
+   "date": "2026-12-18T17:59:12.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News",
    "titleOrig": "- Anthropic"
   },
   {
-   "id": "baf574998958922d",
+   "id": "3b08bc8b04cb964d",
    "sourceId": "anthropic",
-   "title": "Claude CodeやCodexからUnityを操作―外部AIエージェント向けの新ツール群「Unity Pipeline」は2027年に一般公開へ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VVRqQkFHc0JiQmdRTGFSXzVWaFptbTI4VmQtTXh1Vy05ZmIzUENHZTBwQURSbWpxYWtQM1BIR0x2UDRDcjljdmU2VzZ5c1RUVVdta0tEajA5M0gzUEd3?oc=5",
-   "publisher": "千葉テレビ放送株式会社",
-   "date": "2026-12-18T08:57:26.000Z",
+   "title": "AnthropicがRattleを公開、x86のバイトまで検証する言語",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR0ZlVTl2c2tqXzJnYk1zS3FEc1FQNDU4WHM2Sm95TG0yclRaaHlya0lxdkNFN3RMY0Q2NTFfZ29fR1FnZVNLVkVzMEZ5TEVoUGtPQ3MyRS1JNElQZEZBd2JXWkFmaFFBSTA0N2NmWGlpOHJwUzF0TXFZMzJVYlVwampZYw?oc=5",
+   "publisher": "Pasquale Pillitteri",
+   "date": "2026-12-18T17:58:01.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "e8a3f82ef8b10a09",
+   "sourceId": "anthropic",
+   "title": "アンソロピック、Claude for Outlookを全有料プランで提供 Wordの変更履歴を一覧化（ビジネス＋IT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Yc194d2FwbFpGeUZtc3NOQXlOaVp5Yl9hQUtfM0tqSFk4Vm96ak50LTNLTjZKUWJ4NHZEY2dMdHkwNklhUDNzQl9vZzRsV1NlWGEyY3N0alVvZ21MM19Jd0lHdkFhQzlfTEUyYmNIR2UtTGtmTTBqa0JEdUF2TjA?oc=5",
+   "publisher": "Yahoo!ニュース",
+   "date": "2026-12-18T17:08:45.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "0f0e94ad575072f8",
+   "sourceId": "anthropic",
+   "title": "Anthropic、上場1カ月でNasdaq 100に採用…JPモルガン「187億ドル規模の買い需要」",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52NXcyblJIbDZfS3A2M1lVWG1QRVpnYk4wX2xmMHpaNHFMTGJQbF96dFFKanhkeVN4MFpsNFZ5UUc2YTl3MmE1WDVVaFZ6dXV3WG1tZXJaaEhBY1JKWEJ0LTV5XzI3QjBzdnN6dWhhc2E4d2lC?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T15:25:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "cd11232454ef1158",
+   "sourceId": "anthropic",
+   "title": "Morgan Stanley、Claudeエージェントを財務・ファンド管理業務に導入",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1BZZnR4UzhieWotS0I5REVwaThNbThuZ2MzR001MWxid2VlVUVaNlpycVpaaHdvMm5kTk9VTElNanVSS3BVR2FVNHhsZWl1UUl5Vk1TVDRnUy13OGxacGF6Ui0wQ2lsbGt3LVpYTUJLQlBYaWdYdm5uakxSV3Y3dUg4RUMxc3VxbkRaZjlKR0xCOEFTNUFBNzlXZw?oc=5",
+   "publisher": "Unite.AI",
+   "date": "2026-12-18T15:21:05.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "e6dbd08ea61dec46",
+   "sourceId": "anthropic",
+   "title": "Anthropicが過去最高値、指数買い直前に急伸",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OWTVhREpzeVkwVFoxakc5eWtSUjZNUnJPM2NwajJrTjNfZjMxQ0pGWm9vVi1iWVNUWXktcjVIM01PX1laM0N6dV9hVnNPZTFETFo3WWN2Q3FnUHlLNjlEYWdFTC1XckJlUDhJWVlkQkJRQ2M?oc=5",
+   "publisher": "BeInCrypto",
+   "date": "2026-12-18T14:28:59.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "571a46bd86195729",
+   "sourceId": "anthropic",
+   "title": "Claude Conjectures, Anthropic publica un catálogo de ideas en biología y ofrece hasta 100 millones",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDNpY2FmT250S3NMN21MamVtaGFRaHdYd0tXRnhoemIzbzFjdWt1UUNJMlR4dkJVM1UwNDkxRkRMYk5OYVo3MzVYdHZfdktwX1NFd1NhS0pac0NEclBacndrd0hrQ2lhZk9yMVBrS2tWUExtelpseGFXV3BvR1Q1VjJlb0dnTmU5?oc=5",
+   "publisher": "Meteora Web",
+   "date": "2026-12-18T13:27:20.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "286ac7a11dd40d77",
+   "sourceId": "anthropic",
+   "title": "BoxとAnthropic、企業コンテンツを活用した安全なエージェント型業務の推進に向けパートナーシップを拡大",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNOE1mWUV5MVYzN2xkbkJoQkhYQ0dfUFFFV2ZhYnRYSTRuZERuYlY4QlNacG8yZnhBZW56M2lQa0VNX0ZIeGNUSl9LM25TYlVUWU8yYUdkdElWaGhfRlpZYm92UUJJSkRxZjhJcm9BZno5QQ?oc=5",
+   "publisher": "Infoseek",
+   "date": "2026-12-18T13:10:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "97c2edc0c04a7058",
+   "sourceId": "anthropic",
+   "title": "Anthropic社内で激論：Claudeに道徳的配慮を認めるべきか、報酬まで支払うべきか？",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DNHBXWXl1RGdjZ2hIeXI2RmtKMWoxeXZrTE5aeTBKdF93SDR3TXZNZm9ET0hQZ29Ud1VjcXJieElNNEc2cGN5MXRVQUFPeUZtV0JTN3lnaktRUDhvMmw0eHBBc1N3Rlk3OWY2WXFVVXdyTExZ?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T12:25:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "6de0ae45e61249ac",
+   "sourceId": "anthropic",
+   "title": "Box、Claude向けプラグイン強化 Anthropicと提携拡大",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZRHJGLVJCdm12UWs4T3cyb3JrYmNnY3lZTVFPV21JQ0ozRnN5cEtRZXpEb2VYTVJ1Z3R1cXVWTHJaRzhKLThKNDNRbmVGdXFHaWNSeFlwdFZBTU9EdXQ5V09WNXI5d2s?oc=5",
+   "publisher": "ケータイ Watch",
+   "date": "2026-12-18T09:24:46.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -566,12 +674,12 @@
    "via": "Google News"
   },
   {
-   "id": "99ea688f31e7f7ac",
+   "id": "8b4c467b610cc613",
    "sourceId": "anthropic",
-   "title": "米4州がOpenAI・Anthropic・Meta・Googleを一斉提訴 — 「壊滅的リスクの確率10%以上」をAI企業自身が認めていると訴状で主張",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtWEVIWVBDV3M5R2Vnb09xazhaWXFZdnB5dW95TG5sTU1pcTQ3UlFYVWVvWmJzcHpKTUpiNExSWjFpbTh6eDBPR05IZDN5ZkMzczdjOWVoR3dweGU2cDlNaVk4dTljMmpqSmZrb0lB?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-18T08:36:26.000Z",
+   "title": "Claude CodeやCodexからUnityを操作―外部AIエージェント向けの新ツール群「Unity Pipeline」は2027年に一般公開へ",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WVHhBMU9naWRCclVqN3lhaVhFTG5LLUZCMkdVc0hOdTQ1eWZ4S2JaYmlEY05jZ01zNVVZbUxqX2JDQWdrSVN5OE9faEJTNHV2WURuZDJUZk1Cck4zSjA1SE95MG02a3lE?oc=5",
+   "publisher": "GameBusiness.jp",
+   "date": "2026-12-18T08:43:41.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -654,34 +762,12 @@
    "via": "Google News"
   },
   {
-   "id": "ca1eeb5aea7f47ac",
-   "sourceId": "anthropic",
-   "title": "Claude Quick Write、話した内容をほぼ全てのアプリに直接入力",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbURCb1NCZy16YnNSSy02aVlmTXZkdGRMblIyNHlaSEQ4dmlyeDA2WklvNzBOZVVDa2FaZXdjU3ZNWXI5Mk50WkU3anV2cWhyOTM5UXZpN3hZbUxkU0NtRmRhN0RRVnRjSGxOSGZrS1EwZm41d1NwWUotb29hYnRtUDhn?oc=5",
-   "publisher": "Martin Cid Magazine",
-   "date": "2026-12-18T07:12:52.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
    "id": "0c9a87bcd92b8135",
    "sourceId": "anthropic",
    "title": "ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TU24tN0xMQkRkSUhzemNwLXZ5Tkk5Q0JXSElEMXZVQVpHQ3k0MlppcU1UOHRfM0kxTU5SZzZOc1dZZlNQV1VmMFZFa254ck9wOWIwaGltQnQtU1dZMUdJVmIzZGg3eWRaRUxGVHBMUFpLal8zLXR3dzRR?oc=5",
    "publisher": "GIGAZINE",
    "date": "2026-12-18T06:27:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "c8c7b983dbbebdce",
-   "sourceId": "anthropic",
-   "title": "プレスリリース：ブリューアス、Claude のアーティファクトを活用した業務アプリ開発支援サービスを開始（PR TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnN2dMWUJjX05qUW9TdWhkT3doVXNEaExtbHBFTEtWcFVhNzA5YWhZdHRpNFNBdHBUUnlOVXU1eUNsUjJ4MHAzT1g3MEd2Q2lycFF1M01oNUxjdXRlX3hCTEtQalFPT3NU?oc=5",
-   "publisher": "毎日新聞",
-   "date": "2026-12-18T06:23:13.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -764,6 +850,17 @@
    "via": "Google News"
   },
   {
+   "id": "1de139ec3971fdf5",
+   "sourceId": "anthropic",
+   "title": "Anthropic、生物学の研究候補「Claude Conjectures」を公開——OpenAIは選挙対策報告、Googleは医療向け埋め込みモデル",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3SWNYdmk2UXEyUVA4YWRBejhZcjNaVE40VTl6QkZiY3RVclR5cmtFZm5JSmJsLThWQ09J?oc=5",
+   "publisher": "Howl.link",
+   "date": "2026-12-18T03:10:29.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "241fe1a1fba5fc84",
    "sourceId": "anthropic",
    "title": "Claude、「ライブ翻訳」に対応 PCも話すだけで入力",
@@ -835,7 +932,7 @@
    "title": "モルガン・スタンレーがAI計算資源を分解：Anthropicは8割を訓練に投入、しかし競合のGoogleから計算資源を賃借",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFcEJ1QVNfcGVqN1lyTTkwdlR6dm9JYzhlX1YybkZaU2Nzd2ZKVHFPZVB1RnRPODVmazdiR3VHVXhSbF83a253NjhXTmw2VG1MRmZGTlFfM3o4QzRsTnJOaG93bi02MmwxRDQyeDRfNU1fbDV0?oc=5",
    "publisher": "BigGo ファイナンス",
-   "date": "2026-12-18T01:29:57.000Z",
+   "date": "2026-12-18T01:25:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -852,103 +949,92 @@
    "via": "Google News"
   },
   {
-   "id": "30788293802e590d",
-   "sourceId": "anthropic",
-   "title": "「Claude」の新機能「クイック入力」でほぼ全てのアプリで音声入力可能に",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5leG9fa05ZTXFvUU91cUhONFctN2dsOHZJT3poSU1oLUg4RkdhdUMxQ0pONFY3eVdNbDVsMHotV0phWlpsZ19iWFRXR3QzQnEyQjRn?oc=5",
-   "publisher": "ZDNET Japan",
-   "date": "2026-12-18T00:28:00.000Z",
+   "id": "f71bbb2352573d41",
+   "sourceId": "google",
+   "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMc0RueGpybHBZMUJXQ0FzX2RBM2ZhY0VnaVBDNVFFck0tMW5sMjJXVmpha3Q2eHFsLUNMNjVDZ3kxNlBHSHFVaU0xaVg4VUpCTEhaNldQbjF0ZFVXUS1DeUd6Zk5fQXBs?oc=5",
+   "publisher": "窓の杜",
+   "date": "2026-12-18T21:45:53.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "5a1a95b18c439676",
-   "sourceId": "anthropic",
-   "title": "Claude Duet韓国正式ローンチ、Muse・dots・PickleにNAVER・KakaoまでAI秘書競争",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vUlZGcFRPLXlzREctdTI2NzVzdk5ScW1ieTgzOGI1Q3hVU29UQXhrdlA3YVFVMTlIcy1KdUpSaHZIcFRGQnFBQlk5X19qMk5nb2p4N3VKMTZ6S2JGNnJxQm01S2JZUEVZTmphSWxiWWtHSDA5MTZrd2w1c3dNUQ?oc=5",
-   "publisher": "KORIT",
-   "date": "2026-12-18T00:16:14.000Z",
+   "id": "e3437e8512f8d4a0",
+   "sourceId": "google",
+   "title": "グーグル、高速判定特化AI「Gemini Decision 2」提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tZE5Cc2NWUi03WGxHMkNBRHRqcW9FRkVmOWNVOWM0VGdmVEM4TmFtZ1JSZndhWHUzWWw2N05GMHdlQklZbmdJaG5tZTNzWU44TmFQRjQyR2lncjAyVDc5MDA2U0JQdkU?oc=5",
+   "publisher": "ケータイ Watch",
+   "date": "2026-12-18T21:00:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "c217449be0cd56b5",
-   "sourceId": "anthropic",
-   "title": "Anthropic、Claudeに音声入力「Quick Write」 リアルタイム翻訳も追加",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWFRGUHNnbHJSX1FLNE1xT3dYRm9sdk5ZZEtkY29teWpfREs2eVk2R2VFRTYwbnhoYm1fWnJSeFhIWnZfMlZpRE1yNm9JUGJ6bmlsamVhMVFiRktLSDMtWVplYWFQVGFNUm52dzlnWmRMYUhCeEtDNHNJZW9yUHlzN2FGSHdUM083YjAwRDdqcDU0VlphOVZ1a2MydktGR3JsemJNNExCck54QjB3UVNFYkp4VUFLMG5mUXJRZg?oc=5",
-   "publisher": "디지털투데이",
-   "date": "2026-12-17T23:55:39.000Z",
+   "id": "c8795cccba0d4a9d",
+   "sourceId": "google",
+   "title": "グーグル、新AI「Gemini Helium」を公開 前世代並みの知能で出力トークン40％超減（ビジネス＋IT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hX3VJZ0FMc3NOYVo4VnFHMXhtMkNDVUNUX1ItcDFXMnlYbkhkZGZKb18xWm54Sl9nbWhpTHlacjN5dDR2bkNvWWlScGtGV2F5Vk1tcW9hV3h1RmU3UDM4eWRWdldlaTBGTzdjdk1uejFhemxLVU1SWXJKYnZlU3c?oc=5",
+   "publisher": "Yahoo!ニュース",
+   "date": "2026-12-18T17:57:20.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "011e871cdc5ae357",
-   "sourceId": "anthropic",
-   "title": "Claude CodeのBashサンドボックスを組織全体に強制適用する方法 — 設定ミスで素通りになる落とし穴と「防げないもの」の限界",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sbzlwQk4xMHRGbHg3dGxJUTM0OWxwRy1yOXB6R1Z1anhEUDVIX3RBVEhPQnFGOVNUWnItNWZBT2RjMUR5ZkNKYy1uTXJIQU5WZ3h3LUtnbWR2U0dZY1U5MXB6cjRVWk91dFpleHB3?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-17T23:35:42.000Z",
+   "id": "cf7f232cc5db1212",
+   "sourceId": "google",
+   "title": "グーグル、Gemini Heliumを発表 コーディングコストを最大30%削減",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5haHQtZERIOVdxeXRvOHJ2QnpYRm0tMy13YnI5S0NyMk1vdmNhWUhILVVhWWxoU3ppbjNaYjRJNnd4SEhJM01HMVY1VWVqM0IxTU9JanE2UE5hdUV4TW9QVW5nZllRdFpVSVpURUpBSTBrZkxN?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T17:25:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "ecd1f105480730df",
-   "sourceId": "anthropic",
-   "title": "Claudeがどのアプリにも音声で書き込める「Quick Write」を公開 — OpenAIの音声機能発表から数日後のリリース",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xVmRnMVNNV3JyUGJGUHlER0NBZGhOX0x2YmQ1eXBxTERHVmFneTNnN0dwZnNGby1FUXpDSlNhX3FRanllSmhFWkctZUNQc0h2RW1fNUhVY21ka3VvVV9fdEpXMU5Vc2ZseEVHRU9n?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-17T23:35:40.000Z",
+   "id": "5206390b9aff8d75",
+   "sourceId": "google",
+   "title": "Google、大量処理向けAIワークロード用のGemini Heliumを発表",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNklIdm5EUmxXbGxScjJSVTdjOFZmb1B3U1Z3V0N2S0QzUnBWYi1NdVhoSjJIT2h3NjNpNEFQRmdHc2V1NloxakxQQkt4aVVOUEFweDM4OUp0VmlSNFNNdWFUV2M4cVA5Sm4xYzF4Q1pCVnpsaWkwWGRmd0YxbzhLMXFLT19iNC1mTmpYWjh2b0Z6MnVjWnl6VFBJTkFkdFU?oc=5",
+   "publisher": "news.lavx.hu",
+   "date": "2026-12-18T17:16:09.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "513de30c81daec9a",
-   "sourceId": "anthropic",
-   "title": "AnthropicがインドにAI研究ラボを開設へ — Claudeが米国に次ぐ第2位の市場で、現地スタートアップが警戒する理由",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93MFVHSFpzcWI3OVdQalBYUzFYQ1RjZ3RTQ1NNdUljS05wUnJYZFA0N1NzclJaeFRxUHdabXhJalVmaHo0UWRjVnpla3NmbF9iYjFGNW5jS1kwbzA1aGFoN2FjSl84VUdOY0paUExB?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-17T23:35:36.000Z",
+   "id": "c18f428b55474ed7",
+   "sourceId": "google",
+   "title": "Gemini Helium登場、価格はHydrogenと同じでFlash-Liteではない",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZjZ3U3hwRFBYUkpNMktZNVdBOWVGbFp0emVIckcwVHN3S1AtQ2hHVWE5Sm5KcXp1WlNNbk0zUEhVdC1xeVZza3lQeHVpRzlzZ1FPR3ZheGpMSDJ1WVlMZGNuXzFUSVRKSGxSV1p1cGdNelRwcDN5SFlwUkdHLXc1R0JJZ0tIdmxaSzlObE9hRndBZldiQlhFb2VKb0N6WG5BSkJjOVh2X3ZsUQ?oc=5",
+   "publisher": "Pasquale Pillitteri",
+   "date": "2026-12-18T16:56:32.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "fc6fa5ac0bf8a81e",
-   "sourceId": "anthropic",
-   "title": "ClaudeとGPTが400年前の文書を発掘 — OCRノイズだらけの古文書54,000行を精査し1593年のシェイクスピア法廷記録を発見",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9maXZvdnBpZzNOZUtiMHVZU0ZqRkpiTXNmTEF1VFFrNDE0Q3NOSHpQRnZOQWdBcXlKektFMVdJNnVUUzdwNnFwODBtSGItZ1ByQVo0SkRNV25yWTlKenlEUUhzMHpvamVEel9ua21B?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-17T23:35:26.000Z",
+   "id": "0d4b483606a35253",
+   "sourceId": "google",
+   "title": "高効率/高速AIモデル「Gemini Helium」発表",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XZk1jRXVfV0t2YktMRnIwZ2l2V2pWU00tTGRLY0FrT0RKWFdFUXFCZFQ4eV94bmU1eUVTc2c2RnRQeVlPcXR5TU5veW9FSXUySmdXWExqeExjeldx?oc=5",
+   "publisher": "Jetstream",
+   "date": "2026-12-18T16:51:02.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "572837042ad356e5",
-   "sourceId": "anthropic",
-   "title": "AnthropicがClaude利用動向データを月次公開へ — 職種カバー率が2年で倍増、所得と利用率の相関は85%に上昇",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEYnp6V3ZGYUhiYWFXcGJMNnhKYVNfSjNyN0hFSFZIUEVCMXQyVWtNdXNYNi1aV3U4a0pKbWFpYkpqYkNuQmFianNSdFJDYk1XazN4dUg1X1ZRdjlwUHhJNzE4UDEzWUFOcTlselJR?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-17T23:35:18.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "359cfdc5006a0cc7",
-   "sourceId": "anthropic",
-   "title": "Claudeの入出力をAnthropicに残さない「ゼロデータ保持」 外部サービスにも対象拡大",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tdHM5Y0tWdDA0LV82N3FDSnBtaVlzMzFpS0FySTM3ZHJ3YUx0T1lrRUJKVmJfR21GSGZ2MVJnMTZFY1RoeUE3SFAzUm1nRzVIMWd4ZVNIdEdXWVFSd3Jz?oc=5",
-   "publisher": "千葉テレビ放送株式会社",
-   "date": "2026-12-17T22:42:25.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
+   "id": "0954f897f7ded6cb",
+   "sourceId": "google",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "publisher": "blog.google",
+   "date": "2026-12-18T16:00:00.000Z",
+   "excerpt": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+   "via": "RSS"
   },
   {
    "id": "e5ac7e7418fa51cf",
@@ -995,23 +1081,34 @@
    "via": "Google News"
   },
   {
+   "id": "4c6a1eef7b1d49f8",
+   "sourceId": "google",
+   "title": "Gemini Helium と Gemini 4：どちらのティアのことですか？",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1UXgwZDhjZXpJTktuZWRzWVdpUHhUYm5rYnlYTjY0YWpLQmxSdTYxeHpkQnlIUjU3eHlPc1lreTIwSjItX1FEVThwSllnQWE5cTU5TXVJOUJVRy16MDRlNjdzdTFRelFHUEgw?oc=5",
+   "publisher": "OrcaRouter",
+   "date": "2026-12-18T08:50:58.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "a706a19a5d70fac4",
+   "sourceId": "google",
+   "title": "Gemini Helium 対 Gemini 4 Hydrogen：同一の料金表",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfZ3F4RlduNXVJVGgyd3JZYzI0cHNfSThIdnhwQ2R4dlB3Umx0TXZMRlhsS1F1eFNFWms4M0wtUUZpRVpWUnljaXotYnN4SU9jem8wQkVYVUFteDZTbHJPUEt5MGN1YUdDSWtvUVJUeTlzRVlyVTZJ?oc=5",
+   "publisher": "OrcaRouter",
+   "date": "2026-12-18T08:49:43.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "70431c334aa6f6ff",
    "sourceId": "google",
    "title": "「良い知らせと悪い知らせがある」――Googleの新AI「Gemini Titanium」、48時間で100件超のゼロデイを発見",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XbnhjVEhNMFVDWVZ5WllHU1pGYTJYZG9qSmJkWHVfdEhjQ1BKMXFkakJrRy1palJiZjJ3UHE4V091UQ?oc=5",
    "publisher": "shiritomo",
    "date": "2026-12-18T08:29:04.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "d515c7d677fe34c7",
-   "sourceId": "google",
-   "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、映像にも反応する全二重AIモデル",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVM2djd1VwNGp6aFpZUEJSU2g3S3piMTRYZlJyNDJEdjFMRXZXRE5GeHRiUDVZYndHNFdFcjFLZ0pkS19LWjN3QktFSlFhRGxlb1RuVXVpZHVKa0hvSU0yMk5rMA?oc=5",
-   "publisher": "Ledge.ai",
-   "date": "2026-12-18T07:54:01.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1034,17 +1131,6 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PdlZwd0NNd0pnaml3YUVpejN1TmF2M1J2dGsxeVAzeUlKNXUwOHRmWkJGXzZXV1ZRWEEzeVNTLVRBN0pVaEU1WVQ4bFFidw?oc=5",
    "publisher": "CodeZine",
    "date": "2026-12-18T07:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "d4b31146b1d17a6d",
-   "sourceId": "google",
-   "title": "グーグル、米FTCと10億ドルの和解に合意―学校・保護者向けに生成AIの回答を表示しない検索を提供へ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ka0V5d2EyM1NyNFNoNWFrYVF2WWhPdFdfZ1NGdmY2NEcxcnpFZXJqN2ZnR1YtZWM4QkZXemVocG5EUGZ3Y3NCbDl5RUdJNkhYVkZDdF9Jb2h4c1FuOG55Nlc4RdIBaEFVX3lxTFAzZUdUV0ZKLV9VU05vSmRnd0oyV3B0TXhtRUJLS2M2bW9EUXRBUnl4S045el9lVEVJQmJHRDFrRUd5RGdiYVFBSDIyWERha2dtOWg4WHRuamZlRVF3ZmJ6UGV2Qmt1eGdn?oc=5",
-   "publisher": "財経新聞",
-   "date": "2026-12-18T05:46:20.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1127,56 +1213,12 @@
    "via": "Google News"
   },
   {
-   "id": "49fe3056e118150c",
+   "id": "fcbd803d0dfbacde",
    "sourceId": "google",
-   "title": "Google WorkspaceのBusinessプランにGeminiエージェントが追加費用ゼロで統合 — 管理者のオプトイン一つで組織全体に即時展開、個別ライセンス不要",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aOGhIenJiSV8xMFdXam0wQTM3MUpIcG04QkRVVTdGVkNSZ1gtbW8zNG5BYUFRQmNjZEhweDZiZlI5MlFfb1NMaHNNbElXUVgtQjA5OTZYZzNydVRER1lJekk3b19jbUd4UDZzTWRn?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-17T23:35:34.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "db0945bf7ef5b2b6",
-   "sourceId": "google",
-   "title": "GoogleがAIエージェントの「自己申告」を信用しない仕組みをGeminiに追加 — ポリシーなしで動かしたら36回全滅した実験結果が示すもの",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50WG9Cc0U2V0Y5TktoZ3ZpRmRTbkd4RU85OG8tZUYwb1F0andXQkR5VTZiRGN5SWhrcjA5eEp2NEZfYUtfQ1pnRDZnZFpZeExhXzI4Z2tSelBWcWhsRnpFaFlURnNJN2cxN2dzQWN3?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-17T23:35:30.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "bca48b0986424999",
-   "sourceId": "google",
-   "title": "Mac版GeminiのPC操作自動化機能が無料に。ソフトの使い方を覚える必要はなくなる？",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13elVQZ01VVUNoVEUtVEpIRHFzbGhBdS1DM1B5YThPVVpHbzU1cE5rSEtFV3luS0ZqR2tMb044YzkxRFVmUTY3ZGpvOG55S1FITXQxYVBseExyUQ?oc=5",
-   "publisher": "ASCII.jp",
+   "title": "Googleの新「Geminiエージェント」、EC・店舗運営に影響する機能とは――UCP決済・電話代行・価格比較の仕組みを解説",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kQm5BMENKV2lhRklFb0hlQzB1NTdtbVJOOXhGRFljeHZrb2h5T0w5U09sVkU0Z2ZsZ0x1dlVtaFY1dXBBdXdmQXNPTkg5bVg2WlRFeWczbXpBSTlj?oc=5",
+   "publisher": "ネットショップ担当者フォーラム",
    "date": "2026-12-17T22:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "3f05b179be4eff13",
-   "sourceId": "google",
-   "title": "AI Studio の Gemini Live Duplex 1：制限と料金",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CRTZrSzJFbXlDYkluQzVaYjgyckVtbkM1WlhGNWtxMUYwc2lJRk9TOWpDU3JtNUtkVEN4TjhxeGliY2VxNi1tODdxbUtpc2xJeWwtOURGaWwxTU83VF96VFR1VGk1N2Z1dFQ1eUM3dG1PTEY1S0M5S1dYcWg?oc=5",
-   "publisher": "OrcaRouter",
-   "date": "2026-12-17T21:06:32.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "44d57d10246ff858",
-   "sourceId": "google",
-   "title": "Gemini Live Duplex 1 対 Gemini Live 1：どちらをリリースすべきか",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kVk16amE3YV9PWHBua0V3Z2s2NUZCVjNTWkEzYkNnMnlLMWxGdmNzM1lsYUJzRkhua011emdmQ3o1UlBkVVFKZktFbVZDTGY3MXZPNlRoekw4TGs0QjJYRFF6eHlqWllNNU9OMXRHR21hMzVMcHMzV0hFdw?oc=5",
-   "publisher": "OrcaRouter",
-   "date": "2026-12-17T21:05:20.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1218,17 +1260,6 @@
    "via": "RSS",
    "titleOrig": "What artists taught us about creative tools in 2026",
    "excerptOrig": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
-  },
-  {
-   "id": "cbeabc726046a9fd",
-   "sourceId": "google",
-   "title": "グーグル、見る・聞く・話すを同時にできる「Gemini Live Duplex 1」",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CejJoeWRBMmtfYVN3ZDdfWmQxWklUUkNnYUVYWlZQbmVtWHVudDZSZ3ZBdlcwOEhaTjgwOUk4ZlZndkkzZ2V4c3laTmNRdHBVQmtJXzFWNlJySFpTUDhGcHBQMnI?oc=5",
-   "publisher": "Impress Watch",
-   "date": "2026-12-17T11:24:51.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
   },
   {
    "id": "d940850946be047a",
@@ -1286,6 +1317,17 @@
    "via": "Google News"
   },
   {
+   "id": "271ebeadc4e7f065",
+   "sourceId": "google",
+   "title": "グーグル、相づちで会話が途切れない新AI「Gemini Live Duplex 1」など発表",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5V0x1UjBLNFlkRnJqMGg2bzl5MVhhQTZKd3YzWi1HOE1vb2pBbVp4X0lTbjA4UlBCR2FoR1dtRDdILXJ3a1E3ZEU4aWtxRFN4LXdQVHJZeWpvV0NadTRYVmpNcnRlWlk?oc=5",
+   "publisher": "ケータイ Watch",
+   "date": "2026-12-17T06:46:13.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "3f425c1384fc1730",
    "sourceId": "google",
    "title": "Neo4j エージェントを使用して Gemini にナレッジとコンテキストのレイヤを追加",
@@ -1303,28 +1345,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vam4wRlFiMlVmUGxEX1NKSjA0VU45RzRUWnVMaHVxLXJOR05oczdFNTdEMXQ1b0pjSGlldGlzaHczMGJMN29ILU5CZFNpX2NnbzZxb2wtY2NFZTE2NnB3R2p5S3BLU003WUxCbVI2LXg3Zw?oc=5",
    "publisher": "Mogura VR",
    "date": "2026-12-17T06:17:28.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "a7b87368b4c77f9a",
-   "sourceId": "google",
-   "title": "Google、見て・聞いて・話すを同時にこなす「Gemini Live Duplex 1」を発表／音声エージェント向けの「Gemini Live 1」も",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2dXBXZk52VGhXNWJaWU5XWkZ6Y1phcnpubVlCSVRiSjZ4cVBEVzRXZkc3UDZBOUU3WW5hbGMyOUJ6bWY5V3luVjhNSHZqR1ZVZ1plWXZpOWtqdXhBR2FKTUkwbXNNT0tm?oc=5",
-   "publisher": "窓の杜",
-   "date": "2026-12-17T04:05:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "22868d41b7eca48a",
-   "sourceId": "google",
-   "title": "Gemini「Google で検索」ツール突如展開",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XN0VuQ080MTQ0Um1RSEEyNWJyVHVqbDkyM2pXMmlmdDMxYVhxalRORklZbXJCb1h0aDVHWWFXd2xGQWZYeU9ISUl4ZTB3SkFzNDQyYkdYV0RtVnpJTzI3TC1XYUJ2bkZXaV9FNHZydHMzZGhoVU93?oc=5",
-   "publisher": "Jetstream",
-   "date": "2026-12-17T03:32:30.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1374,23 +1394,45 @@
    "via": "Google News"
   },
   {
-   "id": "3f597a7085872f28",
-   "sourceId": "google",
-   "title": "Google、「Gemini Live 1」と全二重モデル「Gemini Live Duplex 1」を発表 映像の認識、音声の聞き取りと発話を同時に処理",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RNjM4RnVSU3k0eVgtTVRzQ2pWc0xVSnJIUzU5MTJYb0pLdzNweGo4bmJYekZ5TG1wV256OEVSNm9CU2FCU1dRdDZKSm9US1NIVHZ4UkZlcTZDVVhZYmR4NEdJTQ?oc=5",
-   "publisher": "株式会社インプレス",
-   "date": "2026-12-17T02:16:40.000Z",
+   "id": "3fe343c29e0c7cf5",
+   "sourceId": "microsoft",
+   "title": "Microsoft’s Copilot Reportedly Has 38 Million Paid Seats, and Growth Is Slowing. That’s a Problem for Its AI Payback",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQURSanhibUlON3dvYy13ZmtaZ05lSnZHeEpoTlZNWGVuNnFrNjEwc0NreS1SYXZocDYzTjBQcUNFVFo3eXRIejl5dmh1Mk05Q1FPaV8xak9TZy1EWXQ2WEs0ZnVETVN5ejlUNGRRRXFkbzhvS0pqZjJpd0FkNF94N1Fta28taHdQNDBHMzgxRTRoQTBnelZmTF9GYm9kS0twc0Q4MlViZUZNWmlGWjZOaTJ2N3M1TTZXV0VQVmdRa2QtdHZyamNqclFRV3NhOEZwWmx3UkxFaTU?oc=5",
+   "publisher": "TIKR.com",
+   "date": "2026-12-18T21:11:15.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "69b079ba77261fe9",
-   "sourceId": "google",
-   "title": "Google、サイバー防御に特化したAIモデル「Gemini Titanium」を発表",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEcjQyUXZDZl9oVTZWOFNzMlpxTHV1RGRjWXUtQXF0cERrTUtjN3hhalFaNXljcm45QlV3MFIzMmZSUVBkeHVtZkZKcnRLblI0clBLd3lzNHVwcWgySV9iNnNtRQ?oc=5",
-   "publisher": "株式会社インプレス",
-   "date": "2026-12-17T02:14:22.000Z",
+   "id": "c4d99534457f75e0",
+   "sourceId": "microsoft",
+   "title": "MicrosoftのCopilot有料シート数、四半期増加幅が半減し500万に――成長率は今年最低",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvQUl0RVJNNnlsZnhnQlNZaTVNLTc4ZHkzLVdxVlZZZll6OE9sZ3p4ZGtBTWZxZlFtRjVKaWxYUVJURE05Y2RxWFY5Mmc4dlRvQ3JmX0JPSE0tYzBCZi02dDBLY0J6dUtfOEJLbmFmZ1ZuRl90?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T18:15:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "dd460ab296979bb6",
+   "sourceId": "microsoft",
+   "title": "マイクロソフト、ポスト量子暗号の導入を来年末に前倒し Azure幹部「存亡に関わること」",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13TkY1ZjhvMVZDbWdNU0EwUGZyLWFkVWRtU1pCbF9kT1ZWeVlzd0d3QWpuRFdKaG8xNnJ1Qmpvbl8zRF9lVVJRcl95NTlQVEF3VHJZTXJhb194QmJpcWxEeTBYc3ZfbU1nbXBaYlpCQ3Jqb3Nr?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T17:35:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "bd259e0afdd3dd9f",
+   "sourceId": "microsoft",
+   "title": "マイクロソフト幹部：AIがソフトウェア工学を再構築、プログラマー職の名称変更も視野に",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPZ1JVQ1owZ2xNMzktaGlGN0o0VFlLNU14VHNZakkyQVJhWWRHelV5MTliOVotLU9ZZ3FTcktqdHlzMnhvZjNOYXM3eTJJbFhOc3psbF9FeUJCd2h6OGFwa2syNVhpclV1LVdGMW42eXdhdEFK?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T17:25:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1407,12 +1449,12 @@
    "via": "Google News"
   },
   {
-   "id": "b6645731759e5a13",
+   "id": "e91dcc8838f93c9e",
    "sourceId": "microsoft",
-   "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mZ2l0THhRcjVlRC1Pb19VdWtOeGxBNjJyT1QyRkNteUlPTFYxY05MUC1Gc2s2QW1kbVhDV0UySDgxbjdTbW56Nk1VaVhkeldxeV9obzVjQkZDai1iVGVETWFyd19tU2JudEp3SQ?oc=5",
-   "publisher": "ITmedia",
-   "date": "2026-12-18T07:33:20.000Z",
+   "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で (ITmedia NEWS)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVByLVlhTkpnd0V2dGwtQ2pxOFVKaFFNTERnN1UyV19iQl9qWlZ6allKdjFrMF8wa0hYQnlGcVFucGV6RklzSEdQaTVaQlF4X0FnWWxWdVBDdktpNEM3cTdyTmx2Q19lSTVUcXV4QWdWOUlRS2FtR2Z4bE9LbXhOVmdRTUg3N1NLQk43XzdR?oc=5",
+   "publisher": "Yahoo!ニュース",
+   "date": "2026-12-18T07:35:32.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1429,11 +1471,11 @@
    "via": "Google News"
   },
   {
-   "id": "d4584b7d1a319156",
+   "id": "7c9e788008ab0dfe",
    "sourceId": "microsoft",
    "title": "「Excel」、「Copilot」が加えた変更の個別の取り消しに対応--手順を解説",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14YUtLZHZHTlBJYk1KMTVWa3VfbGJLUVQ2WG5TZzM5OWMxMjhxdTQ4bEdtOGdKQTZqSC1ZT01oc2lGY000QW1zRXh3ZmVlV2lhV0xoOTNDWlNDVUMycUltSDFRVDhleFRKX2Jlbmk2XzNvRDZWYVdHc1VkRlRYblU?oc=5",
-   "publisher": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvcEdQRzdYc1IxdUVuaFRxdTR2YlpGdmJVbklUbXJ4SDRwY1dJRnEyRHNDZ0ppalhpNzNxYVlKcU4xVm9rNE16TzFpbTQxWmZqeHpr?oc=5",
+   "publisher": "ZDNET Japan",
    "date": "2026-12-18T01:20:00.000Z",
    "excerpt": "",
    "image": null,
@@ -1451,34 +1493,12 @@
    "via": "Google News"
   },
   {
-   "id": "0dabcfc1ea1a954e",
-   "sourceId": "microsoft",
-   "title": "GitHub Copilotのカスタマイズがdotfilesでクラウドに同期可能に — ローカル限定だった個人設定をどこからでも使えるようになった",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JREZOM29GMTE4dDliajZvbGpWeXlBajZkMk9fcHdxRG5ya0RhTTNRdl91T0ROSy10Sl90ZUExY2JiN3kzcmlWYzV5bTFuTzJPOFhUZ3UteFFPQzBha3kwMnU5U2lMSUFBMEdXeEtB?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-17T23:35:16.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
    "id": "6ed8b0df145cbaf3",
    "sourceId": "microsoft",
    "title": "マイクロソフト、ExcelユーザーにCopilot編集のリクエスト単位の取り消し機能を提供",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zLTRtSWxTNDY0dC10Q01ZbEJ5Z05CUkRkQndGRWE1bzhnMGliTnhDa1U2WHk1a3YyeHpDa3lJTnJYQmRkU3U3WldGWDJIUjhXTHRlMjgxUl9ZVFl0MEp3aTA1WjctT3pzNGdfNkJlZ2dJcG1R?oc=5",
    "publisher": "BigGo ファイナンス",
    "date": "2026-12-17T20:25:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "665cd3203c3a6722",
-   "sourceId": "microsoft",
-   "title": "AIナレッジツール「ナレカン」が、MCP連携で「Gemini Enterprise」「Microsoft 365 Copilot」に対応",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OSnVwbGNkbktrZC0tZm9sWnYta0ViM2syeHBBeTJXUFlSYVJDT1E3YVBQYmx6dzZON0YzY2huWHQ4WHpSaTBNUE9vY2RidldRbTMzR1JJVHlPTVJJVG9PelhndUNtVnphd2NGN09uSkJoSVVWdG9FRg?oc=5",
-   "publisher": "RBB TODAY",
-   "date": "2026-12-17T15:10:02.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1561,6 +1581,17 @@
    "via": "Google News"
   },
   {
+   "id": "7264fe768c100ec9",
+   "sourceId": "microsoft",
+   "title": "Microsoftが描くソフトウェアの未来、AIエージェントが主要な利用者に",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wNjZFVmxiRU5ZOTFhaWw1bjJQY0JidVRQT0JfQVlncmx0RXVpODgwd1dwT2NTbTQ2eWJTSGU3dnlwVm1oUUhYdzJFeDdfdUdIX3hJamdQWUdTSEtSSmR2Q0VKN3hGS1N4?oc=5",
+   "publisher": "マイナビニュース",
+   "date": "2026-12-16T01:23:05.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "dfd24db71c07de93",
    "sourceId": "microsoft",
    "title": "マイクロソフトのCopilot、週間利用者8000万人超 法人導入が2倍に",
@@ -1589,17 +1620,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PbzEtVnJ5cDVlTG5OZ21INmRyb0dXa3Q4aVJUdmRIOEgwWE5VcURYTG1YTGd4MG93TGFISGRuSGhCQTYwNmRySXAta2ZZSTZQamdhdzRZSjE3aDZseFVUcFZCekpvNlU2?oc=5",
    "publisher": "毎日新聞",
    "date": "2026-12-15T04:53:13.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "bf7c11b59c4c201c",
-   "sourceId": "microsoft",
-   "title": "『生成AIでアプリづくり』が999円！インプレスのIT本が999円セール、Kindleストアで大感謝祭",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QeEhCQ1VOYWdrRkl1Z0M4Q3JOdEZfVXBRaXJfS3dIWWJJYlBuNWJDR1lHUTFjYkxPQ0ktSEJpbGNZenQyZ3lVak1nblNvQjBMNjNwQjFGXy0yd2F5aUtyaHBMVm5KMTBNVzNwNHItWFdQWWtyUFE?oc=5",
-   "publisher": "窓の杜",
-   "date": "2026-12-15T03:05:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1653,7 +1673,7 @@
    "sourceId": "microsoft",
    "title": "Microsoft Copilot のエージェントを AWS Quick に移行する",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSG5oUGNNRUh3QXNhTGNlNWRqeXFPRFdqLVhvNkUyRVhMVkVzcW5kVU5UVUNjZ1Q5TmY5bUVUTnVWTTdFeG1pZU8zamRaX3FUcDlFb3dGSjIyWnZVVjFuMUIwdVpsSGl3bjZEOW5fMEVob1hOS1o1R3ozX0dMUnR4cnZUYXlFMmdsUlJNY29yM2Fudw?oc=5",
-   "publisher": "Amazon Web Services (AWS)",
+   "publisher": "Amazon Web Services",
    "date": "2026-12-11T01:34:10.000Z",
    "excerpt": "",
    "image": null,
@@ -1666,6 +1686,17 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObFpJbzdHVVc4QWtyZWNPR000MVdVdm5KeHY2azZhT0RwX2lLZFliRmNjTHNSdm5XMFl3NUxRSU8taVB4cG03U2Fib2NaZUNST0JpZlcwdWRaYVBtLTFLb0FGODZCc3kxWkdEY2UzbjlTWDFSOW81RjUtV1RxRXR4WlNmT25BN1dTSHN3NVNhQWtNOEVHWDZKX3dYeHo?oc=5",
    "publisher": "Windows Blog",
    "date": "2026-12-10T04:07:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "27f03a3b82ab6391",
+   "sourceId": "microsoft",
+   "title": "電話で相談できるセキュリティ対策相談窓口を開設、無償のセキュリティ アセスメントも提供",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWU5rY2dvUzVvVm5sRi1GazBMMDF4VFhKSS1Hb0dVM0xPUW5JT1JCS0dVdWRzemt4ZGJLeHY2WkV0VUppLWV2SVZiY0lGR0pUSERHZ2lEbWs0WXd1RnQxam1iWlpBTkh4NHUtLWtXc19YTTRyRmRSNkVSMHo5S1ZXY1N5MzZQcXFJTXJscDUxZEtWNURr?oc=5",
+   "publisher": "Microsoft Source",
+   "date": "2026-12-10T01:57:52.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1706,22 +1737,22 @@
    "via": "Google News"
   },
   {
-   "id": "7fb5e319c81a3e20",
+   "id": "6eee9b7b31ede8ab",
    "sourceId": "microsoft",
-   "title": "Microsoft、AIがアプリを作ってくれる「Copilot Code」（プレビュー）をWindows Insiderへ提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMEhCTUlzUDRhWkF3OUJpRWlGWlVubUlXUkZiOHFfQXlKc2JoaHRQQ0tXb290OXZCb285YXFNdndET3VRMUwwcW92TWkwUUliRElJc1I1UURncVFfX01sWHlPQWpmcmhQ?oc=5",
-   "publisher": "窓の杜",
+   "title": "「Copilot Code」がプレビュー開始。自然言語でアプリ作成（PC Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rUm1HQ3d6TkEyQkZkMGlEbzlaQ3hYMDFzMkczUXVaVGJKcFl0QjduYXdPQW9yOGR0bHBKSnFSM3RjNzB2WkdLWEtrRzFPVUl5cGlveTZMMDEyeTFYMmNmV1N0VjFjelJUN08wek5aeDlJZEZLQV8wUk84cWpYNTQ?oc=5",
+   "publisher": "Yahoo!ニュース",
    "date": "2026-12-07T08:00:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "6eee9b7b31ede8ab",
+   "id": "7fb5e319c81a3e20",
    "sourceId": "microsoft",
-   "title": "「Copilot Code」がプレビュー開始。自然言語でアプリ作成（PC Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rUm1HQ3d6TkEyQkZkMGlEbzlaQ3hYMDFzMkczUXVaVGJKcFl0QjduYXdPQW9yOGR0bHBKSnFSM3RjNzB2WkdLWEtrRzFPVUl5cGlveTZMMDEyeTFYMmNmV1N0VjFjelJUN08wek5aeDlJZEZLQV8wUk84cWpYNTQ?oc=5",
-   "publisher": "Yahoo!ニュース",
+   "title": "Microsoft、AIがアプリを作ってくれる「Copilot Code」（プレビュー）をWindows Insiderへ提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xMEhCTUlzUDRhWkF3OUJpRWlGWlVubUlXUkZiOHFfQXlKc2JoaHRQQ0tXb290OXZCb285YXFNdndET3VRMUwwcW92TWkwUUliRElJc1I1UURncVFfX01sWHlPQWpmcmhQ?oc=5",
+   "publisher": "窓の杜",
    "date": "2026-12-07T08:00:00.000Z",
    "excerpt": "",
    "image": null,
@@ -1805,37 +1836,15 @@
    "via": "Google News"
   },
   {
-   "id": "d5dfa072b8ceaabd",
-   "sourceId": "microsoft",
-   "title": "CopilotアプリでWordもExcelも編集へ Officeアプリはもう開かなくていいのか：ITニュースピックアップ",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDWE8yTE1qU3dVWkFfUnEydHNqMk55ZnFUQzY5RFV0enVwZXhzd0ZFN1pBd0tnLV9YUXMydHZqRmEzdmRkUnQwT3prejlBdGZ1RjRsenF4Q0h3WDV2YnlxbEVQXzcwei10T3NJY2Q3dWNtWmR6?oc=5",
-   "publisher": "ITmedia",
-   "date": "2026-12-02T08:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "a75ead8b4e2046c2",
-   "sourceId": "microsoft",
-   "title": "Informatica、Microsoftとの協業を拡大、エンタープライズデータを「Microsoft Copilot」「Microsoft Foundry」に提供",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKSnY2MExZem53Mk5rSUhTakJmc1U4cVA4bkIySVRuQ3h2YjFJSllrVkd2dUUzbVVmQlJNbGlvWHlkdGtVb05xcUNRNWFxSXhUV0RmOE5CTlVMOEZBSjhOMnZRTHM4SzV3bjJ5c1JZX0VqNV9jVHpyb1M2OTBBd1E?oc=5",
-   "publisher": "Yahoo!ニュース",
-   "date": "2026-11-30T23:30:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "b28f09b886e62925",
-   "sourceId": "microsoft",
-   "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み：製造ITニュース（1/2 ページ）",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGSW8xUDFLa2FIN1lxSmREdGJLcUtxMU9tUERKV3ZkcU9fb2FieGJjaVNzcmhYVUFQN2tXRDktcDBLQlNlVm55by1UZ2RRYXR2WWI3M3JXMl9WVkV3TFd1X2ZYeDNJZUoteFBZb2hZUQ?oc=5",
-   "publisher": "MONOist",
-   "date": "2026-11-30T08:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
+   "id": "301263ccf5a0adc8",
+   "sourceId": "meta",
+   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "link": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+   "publisher": "about.fb.com",
+   "date": "2026-12-18T20:00:47.000Z",
+   "excerpt": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the powe",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/2027-EOY-Recap_Thumbnail.jpg?fit=890%2C501",
+   "via": "RSS"
   },
   {
    "id": "d2c59497e0be0b44",
@@ -1849,11 +1858,11 @@
    "via": "Google News"
   },
   {
-   "id": "c02bd267294d1879",
+   "id": "944c7690fb32594d",
    "sourceId": "meta",
-   "title": "六本木でジョリーに会える? MetaがAI「Muse」の国内初の体験イベント（Impress Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xRFIxY0lFc1ZRa19FYUFfS1RWZUhPdE51TWlqOEtHVTFPMlNsamw0VkRNTTgtOEVPZ3BaQkVCY3lPR0FBWWpiUGFhellsRDUyZktJRE5xR18zWkVNT3FNVmhzVjRaZEVNODk1RVhHSElaNjM3TUhfa2NNa1NfcWM?oc=5",
-   "publisher": "Yahoo!ニュース",
+   "title": "六本木でジョリーに会える? MetaがAI「Muse」の国内初の体験イベント",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SZndiNWtJVUItWjB0UHVhV0p5VmJXd1VSNy1jQVdwdnRzQ2lHQmtiZUFyVUZ4Y2xwZ19XTC05NmNtdDc5NHB3dGxGNUR0RnZNM0tvOHpreEZldnoxYV9BNHpNdEU?oc=5",
+   "publisher": "Impress Watch",
    "date": "2026-12-18T09:49:40.000Z",
    "excerpt": "",
    "image": null,
@@ -1862,7 +1871,7 @@
   {
    "id": "bc670f399be2678b",
    "sourceId": "meta",
-   "title": "ワイモバイル、AIグラス「Ray-Ban Meta Wayfarer (Gen 2)」を最大19％割引 オンラインストアでセール開催、2027年2月7日まで",
+   "title": "ワイモバイル、AIグラス「Ray-Ban Meta Wayfarer（Gen 2）」を最大19％割引 オンラインストアでセール開催、2027年2月7日まで",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TdjZiczBUX25vRnEzYUNycnEzcFhkUGROQXNfdGp2c2VSMnA3ODEzSWRUTjY0T0N0WjkyV0NMQ0R6Z2FVU2pfdDNybG02ejdGT1JnaGUzSUxfVDBFY0k2WURyMA?oc=5",
    "publisher": "株式会社インプレス",
    "date": "2026-12-18T09:26:21.000Z",
@@ -1877,17 +1886,6 @@
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83RkZFbjhMcjNOeWxWNXZDelNwbnVtYnhmcHZUYU94X0I5Ni13TnV2aGgwdWNsUGRyUVlmX2lEVkZKZTZUYTBaLURSYm4?oc=5",
    "publisher": "ネタフル",
    "date": "2026-12-18T08:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "be991a2189b1631d",
-   "sourceId": "meta",
-   "title": "MetaのAI「Muse」、日本でも音声で会話可能に 話しながら作業を依頼",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVJqUHNBNnc0UHN5S19Qak1TQnIyX1JCaVFIc0N0SEpCRm9GaFRxVkZVeUJJTm1sZHRLOC1xN18teUVjR1RtdGo0VVZLYVlnMmN2X3JhTHR0azhOVTE4Wkt4a2hnQnJJWElMRFFoWUhHWEYxMjd5dHQ2SnBCaHFtOA?oc=5",
-   "publisher": "UQライフ",
-   "date": "2026-12-18T06:40:29.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -1932,6 +1930,17 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN09PakdKeHV0OUY4TTJrUTRZUnRTd3RwSk1OREhDdW15bnZZNkJqZE9Fd050Q3JubjRZLW01QmloVFNWZzJRdXVraktYMkNEMk9uMmY2eVRwVmRpQnVjNWZnOVJKMC1GYUlpZHg4Z0lCeVZ5d05wS1F4VXVoRHAwQmk3Qzg4Umd6UmtsVlJuZzRIZFJ6cVIxNjN0MDZuUVRSbkNJbHJaN21QUXNXXy1scC1KUzQ0dw?oc=5",
    "publisher": "디지털투데이",
    "date": "2026-12-18T06:18:26.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "97d7baf4cd0c44a3",
+   "sourceId": "meta",
+   "title": "MetaのAI「Muse」、日本でも音声で会話可能に 話しながら作業を依頼",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wT3JSQm5kQk93VUFHaGxBMU12Q2s1Vk1GZlBRUFhfUXV1NkRMcmdjSC0zQjNRUE1UN3pZbTNid0xWblFLQnNsemJVeDQ5dmxWZVppaTc2M1dNOXA0MmFYLVVISjQwSXZic29rcWNaSjRMa3JTc3hyUUJyTGlkY2c?oc=5",
+   "publisher": "Yahoo!ニュース",
+   "date": "2026-12-18T05:41:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -2025,10 +2034,10 @@
    "via": "Google News"
   },
   {
-   "id": "993c9344a0835e49",
+   "id": "a5b79e3e015c2036",
    "sourceId": "meta",
    "title": "いつもの「Muse」をメガネで呼び出す Metaが米国でベータ開始、既存のMeta AIとは切り替え制",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxWkRrRV9kNWxDN1Y3WTZZeEl5ZVRYTDVSeVk1SlJhYWdjVTc4clFFbVBFUHhESnFDT18yZkszMVgzY0ZTY0k0T21mSm1oMjJ5SWVDa1cxaXdudw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qWU4tVGgxaF9SUjQtUDk4QnFGblg3UE9mWXNsTmFDbFU3Wnc0SjYzcWk4QmdZMDhpT1FFZFNwMV96SlpLQUJKekxqQXJfM0RDTnZ2NWtndmhwMjQySzA0?oc=5",
    "publisher": "ASCII.jp",
    "date": "2026-12-18T03:00:00.000Z",
    "excerpt": "",
@@ -2124,34 +2133,12 @@
    "via": "Google News"
   },
   {
-   "id": "f44d27280ba3859d",
-   "sourceId": "meta",
-   "title": "Meta、Museのボイスモードを日本で提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGZtSFdlR2NpN1dlazl3X0VDQlYwVmtXTy1zSXZVbEc5NWlTVWM4b0xlSE91OEE3dTkxMHNmNGNKUmpGUFpjQnFMc3lBUGtCblhjUXJKVG1VaXk4OGpUZHBUOVRUY3JsdmdEbUJUdnlUeG9pWm43ZnQ0M1FCMVROeVV5QklpSWRUYnfSAY8BQVVfeXFMTU42SnNYNWhJQ1doVE5qei1mWWVyWVN6SHo3dWRlNkhnVUxfeGFwbDNXRl9rVXl0ZVhzRThDNTdQaWI1cUZyU1pxR291cVhnN1NkYzEzRk1BNU54WXJuVFVucDBDQ2hGaUxPQlNkOTFHYlYwSG52cVI5YlRnT2VNU094UlRMNlF5NnNWYTRUalE?oc=5",
-   "publisher": "Facebook",
-   "date": "2026-12-18T00:00:22.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
    "id": "c080ded98f8d13fe",
    "sourceId": "meta",
    "title": "メタ、音声AI「Muse Realtime Voice」をAPIで提供 会話中に裏で作業を任せられる",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lY0FoMm1mQkdrQWNCY1RvNUc4aW9lUHNVQzhoVFpMSnl6MFBJcTk0TV9RZUpmMlE3OUdtdkIwWURtS05LZmVGVDdzZ3lubXRLNXNZ?oc=5",
    "publisher": "ビジネス+IT",
    "date": "2026-12-17T23:43:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "9b3742a94ecad617",
-   "sourceId": "meta",
-   "title": "Meta「Muse Video 2」発表 日本の無料Museでも音声つき動画は作れた、ただしモデルの版は不明",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwOFhDTkJMWnM2a1U3R0xxRVpHenY0QmhTN1p1SDdaRzU0SzlHcWlObkYxVnhfLWo1LXZUdHgzTFVhX3BJaVJsalRSbC1RZEs3N2Zz?oc=5",
-   "publisher": "innovaTopia",
-   "date": "2026-12-17T23:10:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -2179,34 +2166,12 @@
    "via": "Google News"
   },
   {
-   "id": "bac10084fa26178e",
+   "id": "aa045aad318f5ff9",
    "sourceId": "meta",
-   "title": "Meta、Model APIを通じてMuse Realtime Voiceを開発者に提供",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZFhhcE5Ca1JZaExPd214UXZRdEZ6a2JjZ1NpMjhGWjlOYmNjNWRRSTZjVmVsSGJicm5qMHAxU0lXNHhYeWNpU3FvMmlPVklhUjFsb1NLNE1UR3kxdnpiQk03RXFkeFNoc216ZW5zLVJmRU0xUGx2VlA2UzNibUNvZ1JZWWUtZlJqOEZrbjZoVzc?oc=5",
-   "publisher": "Unite.AI",
-   "date": "2026-12-17T18:20:03.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "26bdc50f2d831385",
-   "sourceId": "meta",
-   "title": "Meta、コンシューマー向けAIエージェント「Muse」に画像・動画生成機能を追加。「Muse Image 2」「Muse Video 2」を発表",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WGxteU1BSmc3R3I1cENZaDNNUjRnSDIzRVFDUEZLNlNUWXQxRk9SMnNFWVc1ODA5M0tDcUxYQmNCNGUtVjRVUGFIem5nbl9NZEgzbFhTUXJTQndWbTlldWEzVjc1cllYeEdsUlZNOTE?oc=5",
-   "publisher": "mashdigi.com",
-   "date": "2026-12-17T16:25:22.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "ae0c1b17d76081ad",
-   "sourceId": "meta",
-   "title": "Meta、Muse Video 2を公開、音声付き動画を最長30秒まで生成",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMVZrT1RKaHEtcldtZzRVb2g0aUdSM0YzYldHQjNoSW5XUlA0ZGZRQVJoR2x5WG52empIdU5kVl9KamdMRHdHSnVHN21KWndZV1p3MzVpd3czMTdTMzFqRTFoVVdtYXZXSGtBdU5FN1c1M0pmWjNSbkpCZy1xUE1NT0czcnRuVkprUHFjY3lOMGZ3ZDJSVkZB?oc=5",
-   "publisher": "Pasquale Pillitteri",
-   "date": "2026-12-17T15:20:55.000Z",
+   "title": "Meta、新型VRデバイスや新型AIグラスを多数発表 ほか",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XNkh6Q1ZCU1ZHbldDcnVLcHc1OUpBdGllX3NkWWltd2Zvelc5dW1SWVg0Z0U4dDM0YmRrWllVaVJfLVFjRnh4MndKUQ?oc=5",
+   "publisher": "ThinkIT",
+   "date": "2026-12-17T16:35:46.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -2273,6 +2238,39 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Q0RSSjN4QU03RTF6S3o5bWZVcm5NQ1kxYzk0ZnpDZExjVzdYY09qUE1PRHVXRHMxb2QybWJWdE9OcS1nT1kyU0h5Ny0wRWNTVmNqOXFLWTIwOG0tNDk3ZWNaeEloNkQtTTc1WTRfRVdka25EWmtpeG9kSW0ydnM?oc=5",
    "publisher": "Yahoo!ニュース",
    "date": "2026-12-17T07:24:46.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "0e2b70f8d1bc9692",
+   "sourceId": "meta",
+   "title": "Meta、自社のAIグラス向け「Muse」ベータ版を米国で一般公開",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzM2dXbU41c3BtcG4yV1VaTEJzX2xJeFRHelk2YVA3VG52ekNMb083STFrTXNZTF84UEpueGF6MGhJbFhpV1NBVGpobG9RaXhKTHAzbUJYYktCR3MzYWxOTFlwX3U?oc=5",
+   "publisher": "Mogura VR",
+   "date": "2026-12-17T06:22:28.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "3851d09acf571199",
+   "sourceId": "meta",
+   "title": "Meta、「Muse Video 2」など動画・画像生成の新モデル 長尺動画に対応",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMYVdJckxSb3lxakpoZmg2dEtMMElxcDczbVBTVE9CMGVlem96Mk5CeV8xUDVFT0JLMzV3OG9ma3lxS3ZXTFZDcWRHTWJMWWpncGlhcDN3OFptNGI3X3AzM0g3b1I?oc=5",
+   "publisher": "Impress Watch",
+   "date": "2026-12-17T03:56:57.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "486b46c063e211a9",
+   "sourceId": "meta",
+   "title": "Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pcGFFcDZ3NjV3cXRNVU1LYVBDSF9teV90QkxhTGVIbDBlb28xSmU4dnZhY1BmTDRhdFRTRU0wWWE1cmV3N2xza211cDRKcEJEZ0haeHZkQktYblEwbmhoSkJwWQ?oc=5",
+   "publisher": "PC Watch",
+   "date": "2026-12-17T03:24:21.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -2355,17 +2353,6 @@
    "via": "Google News"
   },
   {
-   "id": "7c6931aa3bc04e93",
-   "sourceId": "xai",
-   "title": "Grok Botに画面を指さして質問｜コピペ不要の新機能",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4xUV92WVRKU2dvVFdVZjc2cnp4TjN5OFlOYUw5bnFsZnUyZUlEc3VxRlFBeVZYVF9PUTNmc3hIRXZmZw?oc=5",
-   "publisher": "YouTube",
-   "date": "2026-12-17T21:00:35.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
    "id": "d034d67392345433",
    "sourceId": "xai",
    "title": "Mistral 5.0 Flash 対 Grok 4.8：呼び出し可能なのは片方だけ",
@@ -2383,17 +2370,6 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LR3hQU2lyNUJiQXJOT29BLW9welMxMmx0TjFYYzhxbjJxbjEyNWtsZ0FsSlE3UDhVaGlSLUd0WUZFS0J2NFFZanAybV8wX0Y4aW5ScXhGSEdmNEJrMHptLUFPblpPMHRFbTlR?oc=5",
    "publisher": "OrcaRouter",
    "date": "2026-12-17T08:54:26.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "b522b0ab4e586a84",
-   "sourceId": "xai",
-   "title": "【テスラ】車載AI「Grok」、プレミアムコネクティビティが不要に〜配信予定のホリデーアップデートで",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5NEpfUS1CckZiUksxSXE2SFhaQmJSNmEwc2lQcmxmUWt6VXNEck84MkJCTVB0N0NMcExFSXZGNUE1ZjU2VTJnZjBpQ0hJTERaTEIxc1oxWkxpdlZxODk0MloybzBTLWdOUTUxRkYzaEs?oc=5",
-   "publisher": "Touch Lab",
-   "date": "2026-12-17T03:29:48.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -2454,28 +2430,6 @@
    "via": "Google News"
   },
   {
-   "id": "e464adb08d2202eb",
-   "sourceId": "xai",
-   "title": "Cloudbees（クラウドビーズ）、Cloudbees UnifyとGrok Originのプレビュー連携を提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmZDbnZ5TTgzU1BlZmtCQ3FvbkRxaHJJeVUxVWlWU3RhOWZsZWQ1SzkyZksxdVVaMldIaXNKeXhPRE5DbzlTbk5FQUI1REFIVVFVSktWOHhhOG9tbHF5SkJnUkFsTEE4NEJaVVZPNWxmeDZLVTQ3Z3k3Y2NoM21nN1hFdjkxTUFPTkJxRE9NZFJlek1PSXBqalZWVFFGTU4xZXhLTzJJUk8?oc=5",
-   "publisher": "DXable News",
-   "date": "2026-12-16T02:12:25.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "3cfc5812ded436df",
-   "sourceId": "xai",
-   "title": "パラメータ数が少ないのに強い「ループ型」AIがトレンドに — MuskがGrokの1.8兆パラメータ版を予告、OpenAI・Anthropicも同アーキテクチャへ収斂しつつある",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KYWIxVjhMSWlRdzd5MmdSU1c5MUJrRzREakVJQ2EwSnVNWTFPTlNVZDN0Vi1iX0tadzVrRUFtTFlXaGdJeXBFY29aS2wtSWNHV2RzUWotTkdXTTYwelRUYjgySGxUeFZoaEpOWWFn?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-15T23:37:50.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
    "id": "8ceedd9e0d857c78",
    "sourceId": "xai",
    "title": "Grok BotがApple Watch対応、手首で音声通話 - iPhone Mania",
@@ -2510,6 +2464,28 @@
    "titleOrig": "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?"
   },
   {
+   "id": "c75c73f06618811d",
+   "sourceId": "xai",
+   "title": "Musk: Grok Bot Is the “Fastest Growth of a Product” He’s Ever Seen. Can SpaceX Make It Pay?",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN3BTaHVlRlpzenZkVjk5V2VFOFdNUzdQaDBjS1Y2Q2tTQnBzSGFTdktwd1lBcG84QTB4MG45anlfZHFFS21jdnZ2YjJRQmpBTi15eTRFNlJFdnNZNmVIV2g3VHoxUG1wTE1QQkpDS1FmQlBkeS1ZYk1RcVB5QUd0ZDhDWVVScl9mSHZPejN6RGdiRUsxcjdPcG12TmNHZVV0OTNCcnRZczJrZjh5cVRTSTROUkw?oc=5",
+   "publisher": "TIKR.com",
+   "date": "2026-12-14T15:39:24.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "bed5ac0f0d522673",
+   "sourceId": "xai",
+   "title": "イーロン・マスクのxAIを離れ、OpenAIを放棄すること：ファム・ハイ・ヒエウ博士が明らかにした「恐ろしい」代償。",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTHRqNk8wdHdBS1pSTzZpazREbkJTVnUzZDBVcWFrUWhrREN1UEJXbXl4YU10T3JoZ0Vnbkt6d0hhLWhTMXcwYi1nWFFvSGJwRUR6QzFhMzRhQTkwX3lIaVZTUmFjZ2dfTllKdlZTS1pETmFYRncyZ3ZzX0lpS044VWViVWViWmZpczA5M3BORzZwMUEtdGptLXpGV1ZyZw?oc=5",
+   "publisher": "Vietnam.vn",
+   "date": "2026-12-14T06:23:36.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "7ee46f5459fbb537",
    "sourceId": "xai",
    "title": "GPT-6.3 Astra vs Grok 4.7：安いモデルの方が高くつく",
@@ -2533,6 +2509,17 @@
    "titleOrig": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia"
   },
   {
+   "id": "5ee2bd32fcd53cd0",
+   "sourceId": "xai",
+   "title": "xAIがOpenAIを提訴：米連邦裁判所は訴訟を2度却下、ファム・ハイ・ヒエウ博士は被告ではない。",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2d6T0tpWl8xVWVFRnNEQ1BadVRUUFFQSjAzRTZnWGlQbGl5Mnc1X3hxQ2N0bWsyNGlaV0ZQWm1pTENYaXhMNHZxbjBXRC1WMUY1dzcxUEp2UnBMX0dNRE5xd0VRYjVPdXU0SjdQeV9ZREVGNzJkNXRDZ2xsWF9DMGViNXFZaWg1Mzc4QjZGX0RTV3RZX0ROTHd4MjNEZ1gzbHltdDJmd0NnUjhZRDl5eHJhRlRiQW1FaWc?oc=5",
+   "publisher": "Vietnam.vn",
+   "date": "2026-12-13T08:04:02.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "8d36596401715d92",
    "sourceId": "xai",
    "title": "Grok 1.6T.docx のトレーニング コンテンツの公開概要",
@@ -2543,18 +2530,6 @@
    "image": null,
    "via": "Google News",
    "titleOrig": "Public Summary of Training Content for Grok 1.6T.docx"
-  },
-  {
-   "id": "aac1af7b65792513",
-   "sourceId": "xai",
-   "title": "Grok API: チャット (EU、eu-west-1.api.x.ai)",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWbDFCX0xMZ3dzR3ZtaGpyOTJGbkt5dHRvUmNoeS0yRUZBcExZQmpjT2VuRUFSSXROVWE2SlpoZU85bjJ5M2R1bA?oc=5",
-   "publisher": "status.x.ai",
-   "date": "2026-12-11T21:44:52.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News",
-   "titleOrig": "Grok API: Chat (EU, eu-west-1.api.x.ai)"
   },
   {
    "id": "439d4e2f9acc5181",
@@ -2593,16 +2568,15 @@
    "titleOrig": "Grok: Android"
   },
   {
-   "id": "3ff681c597b18ea1",
+   "id": "fc3ef08db725031c",
    "sourceId": "xai",
-   "title": "Grok ボット: デスクトップ",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FbWJhZFd6UnE0N0Z6aXMycUJmQ2VOVDBUQW9CeG4tZExIdWR2RC01UWhIWW10TWQ4b2h1OHJsT2hodUxYVEhVbktYQkw?oc=5",
+   "title": "Grok Bot - status.x.ai",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sRDVzZU1aRHotVVdfWk5zcFgyZ043Y1pNV25ySXRON0lydlc1MVNjbnlZdFQzR3dreGJXaXVsU1Zudw?oc=5",
    "publisher": "status.x.ai",
    "date": "2026-12-11T21:44:52.000Z",
    "excerpt": "",
    "image": null,
-   "via": "Google News",
-   "titleOrig": "Grok Bot: Desktop"
+   "via": "Google News"
   },
   {
    "id": "7c3a284849057948",
@@ -2615,6 +2589,17 @@
    "image": null,
    "via": "Google News",
    "titleOrig": "Grok Build: Cloud Agents"
+  },
+  {
+   "id": "2a34e1792e57afef",
+   "sourceId": "xai",
+   "title": "Grok: grok.com",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAxT3JmalBrRWlmdDhPZW14b3IzdTgzUzh5SFlIY3g3T3dGSUZaVzVJX0RoelNjMHJBMUtsRHdUb1dKQQ?oc=5",
+   "publisher": "status.x.ai",
+   "date": "2026-12-11T21:44:52.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
   },
   {
    "id": "64293139f0e815a2",
@@ -2639,17 +2624,6 @@
    "image": null,
    "via": "Google News",
    "titleOrig": "Grok Build: Automations"
-  },
-  {
-   "id": "41f6b691877c525f",
-   "sourceId": "xai",
-   "title": "GPT-6.3 Astra vs Grok 4.8：今日出荷されるのは一方だけ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHV3djNnBSVjlPblFHZDhYeXNnVFVxbkFuTEVrUnJ0MVVydmQxOW9KMkFvR2d0d2VPeFBBUWVKVW1pMTdoQ3BqVkk1dHg5Njh1NDNCdUdrZkZWSmk2NjVwWjE5MA?oc=5",
-   "publisher": "OrcaRouter",
-   "date": "2026-12-11T20:56:58.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
   },
   {
    "id": "e51aca83b735e063",
@@ -2686,11 +2660,33 @@
    "via": "Google News"
   },
   {
+   "id": "ac3398fee7fc6a2b",
+   "sourceId": "xai",
+   "title": "米紙NYT、イーロン・マスク氏のSpaceXSIを提訴 「Grok」の学習に記事を無断使用と主張",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haFZKWE1SdTQ2SzVzV3RrTnNEZ19KOXJYY3pHNDA1MWJsckd1UW5NWGhVM2RGRXdwSVlaa2Z4YW85UnU3VFlFUzdVRDhQUWFrX2c?oc=5",
+   "publisher": "CNET Japan",
+   "date": "2026-12-09T08:00:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "617eff58420f7ba3",
    "sourceId": "xai",
    "title": "ニューヨーク・タイムズがSpaceXSIを提訴、「Grokモデルの破棄」求める",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90dVI0YUtWM1FkSDhYcTJtUm5BRTRVWVpodF84UjcwbTRxRmYwQkNOM2Jsbk1zb3JYX0RRV0VhQnRXN0huRHY2OVJ6cF85aHBYVmktQ0NMOG4zZw?oc=5",
    "publisher": "Forbes JAPAN",
+   "date": "2026-12-09T08:00:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "3de265708bdf6fef",
+   "sourceId": "xai",
+   "title": "ニューヨーク・タイムズがGrokの著作権侵害でSpaceXを提訴",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xWEZPa3o1SkdzTnB6cTVxa3N3X0Z3UUNzTlhER3Fyc2tYc0RORkU4NTJlNGE2NXlPdF9uRi1QTk5qOWdpUnhRcnBBc0w3MVZwdVJJY0lmVnJocWFpdG00cGw5V1dRZw?oc=5",
+   "publisher": "GIGAZINE",
    "date": "2026-12-09T08:00:00.000Z",
    "excerpt": "",
    "image": null,
@@ -2708,23 +2704,34 @@
    "via": "Google News"
   },
   {
-   "id": "ac3398fee7fc6a2b",
+   "id": "571cb17da33742e0",
    "sourceId": "xai",
-   "title": "米紙NYT、イーロン・マスク氏のSpaceXSIを提訴 「Grok」の学習に記事を無断使用と主張",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haFZKWE1SdTQ2SzVzV3RrTnNEZ19KOXJYY3pHNDA1MWJsckd1UW5NWGhVM2RGRXdwSVlaa2Z4YW85UnU3VFlFUzdVRDhQUWFrX2c?oc=5",
-   "publisher": "CNET Japan",
-   "date": "2026-12-09T08:00:00.000Z",
+   "title": "ワンバンク、AIエージェント専用のプリペイドカード MuseやGrok Bot対応 (Impress Watch)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbjdMc21FaTJZOHBRWWNMcE1aQ3ZCcm8xeGlGNzZQRzBUOUVmMkJPMlFtd3hISTRWMmlaVU9veXJlTUpobWVjRDVld3l0THR2WHV5M1o4cDFIV0tCUU9MVjdxX1MtTUdRTkNCVTJDQ0M4bDdSaDNKQzVheFJGdEw1SmVTM0tnV1VScmgxRGFB?oc=5",
+   "publisher": "Yahoo!ニュース",
+   "date": "2026-12-08T10:12:25.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
   },
   {
-   "id": "3de265708bdf6fef",
+   "id": "00a35f4168e7f229",
    "sourceId": "xai",
-   "title": "ニューヨーク・タイムズがGrokの著作権侵害でSpaceXを提訴",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xWEZPa3o1SkdzTnB6cTVxa3N3X0Z3UUNzTlhER3Fyc2tYc0RORkU4NTJlNGE2NXlPdF9uRi1QTk5qOWdpUnhRcnBBc0w3MVZwdVJJY0lmVnJocWFpdG00cGw5V1dRZw?oc=5",
-   "publisher": "GIGAZINE",
-   "date": "2026-12-09T04:25:00.000Z",
+   "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96WW1XRWRPQ0YxLW5aSGQwVDA0dFFySlpxOWt2QmlWcndNSWtNOFVQOVpnZVo5UVo5QnFpZFNiN2ticDYzRUxXLW96elQydVdoRHZ3Sm94OXRERklhT28tbEN6bGF1aFU4X2c?oc=5",
+   "publisher": "ITmedia",
+   "date": "2026-12-08T08:00:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "9a43bfa9fd9f9471",
+   "sourceId": "mistral",
+   "title": "Sovereign AI Summit",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySW9iblNJdVp6TXNCVlF1cmhoUkxmVXhpNGg0MHNMX1hnYjU1VVpWbEZmTjdVdGZPUnhEWVg1cmRjZmZYalRsdUJqeFV6TEk?oc=5",
+   "publisher": "sovereignai-summit.mistral.ai",
+   "date": "2026-12-18T13:57:34.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -2736,6 +2743,28 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EcGxQRUpBQmNQb2ZZS19Ma2RkNmdSRzZvRXZNTDFDa0hfemo5YTdGWTQwUVNTNHpEWGRuUTF6MFhHSjZTTzJFcV9rMDdqUi1lcmJnd29ESWFNbjUxM0dHQXJpT1pRNmQ1bHhNWExOMVBuZHM?oc=5",
    "publisher": "mashdigi.com",
    "date": "2026-12-18T08:46:07.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "08a488b55241c687",
+   "sourceId": "mistral",
+   "title": "仏Mistral AI、NVIDIAと共同開発のオープンウェイトモデル「Mistral 5」をプレビュー／GPU1基で動く「Nano」と上位版「Flash」。「Large 4」の半分以下のサイズで性能は凌駕",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKNEVWQi1ocE1KM1VBMHBhRE05QU1XOGhOWjNRUkpubVkxZ3pRc3ZBUUpxUnFwYXcwcmlxT2w1Y1pQMHAzRlQ5WklCM0FQSldJanN6MFpmVm1jMzY4ZHY0TTRkN19QZU1BbHJIa0dOblN2TEJmNTc1ZjY1STc?oc=5",
+   "publisher": "Excite エキサイト",
+   "date": "2026-12-18T08:11:44.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "adf4b9805f6886c4",
+   "sourceId": "mistral",
+   "title": "仏Mistral AI、NVIDIAと共同開発のオープンウェイトモデル「Mistral 5」をプレビュー (窓の杜)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVV8wbWdTN2ZVS20tSXN2RkFzMk1XcXJvTGxySkVhVnhPYk03TEpjTXpNMEFQa0hvRnh1R0loNUZORkV4cXFYbVV5WGFLUVZ4VXdhZ0gxMF82RnJpb2l5X1pkWXdwSDlPSG9NanM4RmxaOU5VM3VGOWgzV1ZlNGNjNkxKNGo5TFFVb3pRRzFR?oc=5",
+   "publisher": "Yahoo!ニュース",
+   "date": "2026-12-18T07:57:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -2758,6 +2787,17 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEV1cThVVWY4eXhRcjJNM1ktWmhWMjd3Y0hlVk84ck5FVWRHSzdURTRHMGpWZVhlalNSVTRVVDVxdjNsSk01a1hYOEZ4YVRWbnV6VWd6SDk3UjN2ZHMyUVdoV2lJM2Mzb3NDMVg1VHBfaHFKY05mRVUzN0h1aXgzNg?oc=5",
    "publisher": "UQライフ",
    "date": "2026-12-18T02:48:04.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "e0d550e4f6c0882e",
+   "sourceId": "mistral",
+   "title": "生成AIのMistral AI、Airbusが社内コードのセキュリティ確認に活用",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hUjhaMjliSnIwLTJrMHUwOHRlV1RuanlUZnZOYm5CTTctaVktVXdEWkJjZjdkTFJiM0hIV0xONnJPbDU0a3M0V1laUHQwZmFzTlRNU2UwVFgwaFJNckJVdnlqZHRMR0RMMG1sR1BYS3g?oc=5",
+   "publisher": "AT PARTNERS",
+   "date": "2026-12-18T02:38:19.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -2802,6 +2842,17 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWlPeENwRjhRZ0YwQ1pNbTdnZXdkOE5oTVlyOU1QNkQzeEltQlJUVTkxQU5kOXp0OHV6Ym5HakxGM1JxUVNMcmFHT0hpbzVIZ2lmbE8wY0tXT00zZWF2bVR0NFRSUUZHUjZmclNCWmZBTnZ1dFVhR3Z1dHFQYmd6X2JxMGZtV1VZVVJFOFhqNi1ueUFsMFpXSmxB?oc=5",
    "publisher": "OrcaRouter",
    "date": "2026-12-18T00:53:38.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "600622d0a59dcd88",
+   "sourceId": "mistral",
+   "title": "MistralがNVIDIAと共同開発のオープンウェイト「Mistral 5」をプレビュー公開、GPU 1基で動く950億パラメータのNanoと4220億のFlash",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CcG1XTEQ0M002ZUNXeWdlVmlKLVRTWXhlRXZJa1NxTWJMS0pkOXRPU0FzZ3l2Y0YyNm1QNWlXY29nakZkdW1qZk9pc3FjYUF6cVlMd3lva2I1V2pNWDdHUzI4R3luZ2M?oc=5",
+   "publisher": "テクノエッジ TechnoEdge",
+   "date": "2026-12-17T23:41:15.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -3060,18 +3111,6 @@
    "titleOrig": "Why am I hitting API rate limits, and how do I increase them?"
   },
   {
-   "id": "d2db4356dde571a6",
-   "sourceId": "mistral",
-   "title": "クラッシュストラル - ミストラル ドキュメント",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXTmU1MXlEQ0tEbmhCeGJQcUp0RW9LeFgyVHVwaEo2aHVUaHo3MXdlMDNDX3BZS3lfdk84Wlk4VzRNVnMxdHFGb0RXd3V5UFBrdElGUmZXUjZ5T1J4TGhwR2xEb0c2NVpH?oc=5",
-   "publisher": "Mistral Documentation",
-   "date": "2026-12-08T16:42:29.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News",
-   "titleOrig": "Crashstral - Mistral Documentation"
-  },
-  {
    "id": "6c6ee65bf548671f",
    "sourceId": "mistral",
    "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
@@ -3140,54 +3179,6 @@
    "via": "Google News"
   },
   {
-   "id": "6e074e0673399dd2",
-   "sourceId": "mistral",
-   "title": "マーキングと検出",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5MXBFMmxtSEFDekk4OWVpZ1FYaDVmeHFzb1EzbjNXZDQtLTRhdVZyeDJVbkNzcktvTTVISjl6TmVybXU1SUxrVEZ6bUhpVFo3bXdvakNyUGVRWk5OWkFaWll5dHVhNV9ubXhZdXJn?oc=5",
-   "publisher": "legal.mistral.ai",
-   "date": "2026-12-02T20:46:24.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News",
-   "titleOrig": "Marking and Detection"
-  },
-  {
-   "id": "194727574b9b5f17",
-   "sourceId": "mistral",
-   "title": "GLM-5.4 - ミストラルのドキュメント",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MOUxMTnMxUXRhTXJvck5SanA3XzRGaklIekc4TndNVi1Rcnk1ZG5RUVFfVWRULU9NSG9iQ3FrX0FFQ0FnWm1HVW5DRXVFYk01enJlVg?oc=5",
-   "publisher": "Mistral Documentation",
-   "date": "2026-12-02T16:06:06.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News",
-   "titleOrig": "GLM-5.4 - Mistral documentation"
-  },
-  {
-   "id": "c366bef914a0bf42",
-   "sourceId": "mistral",
-   "title": "AI が生成したコンテンツを検証する",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE04Q0hiZlpfbjk4WE44VkNzNExPZTBWTnFKUmVsWXl0VG9QdkJiTDVuSk1DSDhDNmhJeTJHVmQwVQ?oc=5",
-   "publisher": "mistral.ai",
-   "date": "2026-12-02T15:22:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News",
-   "titleOrig": "Verify AI-generated content"
-  },
-  {
-   "id": "f6d10e9dde246791",
-   "sourceId": "mistral",
-   "title": "出力のマーキングと検出",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWdnNfdEl6UFUyMHQ3REJoSE54R1JQOG1oN29wVkV3SkdMOFZtaGNkcFFLc3Nqa1A2SWNHM1RZLWlKWEl1QnRPZ3BpX01la0Y0T1lNV01sVlUyc0FsQWhLcHRYRkM1dw?oc=5",
-   "publisher": "Mistral documentation",
-   "date": "2026-12-02T14:25:54.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News",
-   "titleOrig": "Output marking and detection"
-  },
-  {
    "id": "f907eab0f344596a",
    "sourceId": "deepseek",
    "title": "株式会社HelloCloud、LLM推論API「ZDR router」で、「DeepSeek V4.1 Flash 1214 Uncensored」のキャッシュ読取単価を75%引き下げ",
@@ -3205,6 +3196,17 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwMHBka2ZTczFwcTU4ek04VkdzeWItZWN6V2JYZnZsSG9JM2JIRFVaRkZJR0xicHZqSmNsNnVNTGg1d3ZibEl4V2oyRE5fMEhvVWNITXBEQkVBSUJ1WElqNHhB?oc=5",
    "publisher": "ライブドアニュース",
    "date": "2026-12-18T09:24:38.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "de86dd452cd8ebb4",
+   "sourceId": "deepseek",
+   "title": "DeepSeek音声アシスタントが正式リリース：4種類の海洋系音色、iOSとAndroidのシステムインタラクション層にも接続",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kWmZIU29LWklOTU5VS3hmTEk3TWRwNVQtOG94ZUxpVU5GaHZFZUhPVDF3dE1jZ1h0emIxSVRsV2p5YWZCdEw5VndfajNwRTZYbExRWm9KdWZQTFF2Umo5dTJmcmZwWnIxbFNFNy1qM3p1T19V?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T09:05:00.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -3238,17 +3240,6 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfVG5FUGJrUUh0YkRMNzNsd0VFOEVfNXMzS3UzVWZOd1RHeERuOFI5X05KZnRHcmllQ2lPbFZiYnRKX0k0Qjg4?oc=5",
    "publisher": "Dellows News",
    "date": "2026-12-18T02:00:03.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "ab35d4c23b8588c5",
-   "sourceId": "deepseek",
-   "title": "Mistral AI、オープンウェイト2モデル公開 低コスト運用で競合に対抗",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeHNIaDA1amJOay1RZUY5dThyNzNBNjgzYWUtaG16WUFMVXoyRGg1ejFneGsybktYbGkybVg4RnhKakFmcGs0OFZhVzA1WHVTNTJuMnR4MjRjeGx5WW1Yc0F0Z2dKU3NTMlhSSjhJSTBMd1g2ckx2dUkzcUF1VGR0djlfY3FWaXNaTmFtck94UERzWDZxZGEzRFJBSlNiTnlIdjJ4ZDgzaWxSTy1ERXEwWGIyWkpDelhGQ1U1ZGRSM2U3Nkd3RVhmd3VuUzdZbTA?oc=5",
-   "publisher": "디지털투데이",
-   "date": "2026-12-18T01:47:25.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -3353,17 +3344,6 @@
    "via": "Google News"
   },
   {
-   "id": "dbf43f7d74bbe9dc",
-   "sourceId": "deepseek",
-   "title": "DeepSeekが初めて95後起業家に出資：理格万物が設立1カ月でエンジェルラウンド、投後評価額7,000万ドル",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWME5yVkFTMXJYOU10Y1BMbm1tUzNfOXZNbzFnTVlVMEpIODRTM0dFTVRHb0laLXA1UUtMcVhlamE0VUlzOXBXODRVbHlmSUprVGU0SzZvTF9FZWk4cTh3OWc0TE5EU2RENDduRUJrc0dpeVZo?oc=5",
-   "publisher": "BigGo ファイナンス",
-   "date": "2026-12-17T14:05:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
    "id": "2fbc63aa81a8cc16",
    "sourceId": "deepseek",
    "title": "米4州がAI開発大手を提訴。AIの安全性は誰が、どう判断するのか",
@@ -3414,17 +3394,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94b2FELW5UbGJ2WnI2VGxIUThHYThtclZBYWhzbG9jNDU5b2sya2FxeDgzaDdBMGtZanVBYlFPcEtQcXRoQTVsUEJlXzJOZk5qcFF4bndWd3F3NVppdG5xWTl1OU5aaEVJZnB0QWEydURydw?oc=5",
    "publisher": "日経クロステック",
    "date": "2026-12-16T22:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "61ea76b7de95e629",
-   "sourceId": "deepseek",
-   "title": "Hydra 1 Flash vs DeepSeek V4.1 Flash：オープンウェイトの分裂",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zMUlZVWZsTFRwRFVzd2VUb3l2SGRkN0Fla0VHTzdXaDRYdHNRQzJuSEN2dklxMkV6c1pCSk5mRmJMQVlld0h4MkhyX1pHaHlaMnRrY2VQUmwtVXBEWVlUOWpsTnJqbVdCUUktTGxEdXJWY0ZNUnp1N25B?oc=5",
-   "publisher": "OrcaRouter",
-   "date": "2026-12-16T21:12:02.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -3628,23 +3597,78 @@
    "via": "Google News"
   },
   {
+   "id": "e261340ad3265f0d",
+   "sourceId": "deepseek",
+   "title": "DeepSeek V4.1 Flash 1017：1,000+トークン/秒、コスト2倍",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JcTFnRGhKd2V6QXRKbUxPenZXTlRSSWZSX01JQ21hSXA0OHNUbmlIZmN6cG5kRzB2c0lld3JvdHRnT2szTW5hNmZqOXZXM3NobkthVVVKc3RjTWZlU0R3cllxY1BqNGFQRDZkNVg4WDFzMWZIRkg1dkhTaWpnM0E?oc=5",
+   "publisher": "OrcaRouter",
+   "date": "2026-12-15T09:08:21.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "44c77c1907abbeb8",
+   "sourceId": "deepseek",
+   "title": "DeepSeek V4.1 Flash-1214公開、エージェントのタスク実行を強化",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3VGZkRRSHVRZXd0dHhsNmNmYkRydjFTU3BrVjJEMUVLZTdzSmlRMG5OT20zSy1BYzRqa3U0Q0EwWlFSc0Q3T291QkgySzhpZE1hRW5jM3VucHNRT09UdFJVZFN2UlI0R0QydmM1OExjdnRLT29XVUZjQ0ZDMHJvMUh0YTZuaWZv?oc=5",
+   "publisher": "remio",
+   "date": "2026-12-15T08:36:08.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "da8b3de66635f656",
+   "sourceId": "others",
+   "title": "Perplexity、エンジニアリング業務向けに構築済みAIチームメイト12種を提供開始",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUdTdWdDd3lwUzVVeFRtb2MtTGlMUVBxVFRWZWFzT1RpdXQ5MWdHRGhWb1ZVSnRXelhXUnJhOGJ6cTlWRWNFay1sRjU3ZDVudmY0bVpnS0lhVWx4WGczM0JZeTA0djhVaTdZVVZqU0Q2NUJ2dmpJay1pb2hON0x2bm5ZVDBpQTJta1MwbVhzRnptUjE4eEE?oc=5",
+   "publisher": "Unite.AI",
+   "date": "2026-12-18T19:30:04.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "3cdfe0925ed584ac",
+   "sourceId": "others",
+   "title": "エヌビディア、130億ドルでHugging Face買収に独占懸念 幹部「1,800万人の利用者の信頼を決して損なわない」",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05R2ZFOENUYVRsZ292TldZM0tZUGx0a1pCei1tdjFhWnRRRHh0Rm9BM3FYU0dKcW1qRV84V3QyeHJYSnFOQ2tkMW1OWWZyMXJTZ3pvbVNodnNDNDBtRG54Yk5hcXhMR0pfOG9yQVFWc1JOX3lu?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T18:15:00.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "8d29e50417b8aaca",
+   "sourceId": "others",
+   "title": "Perplexity、評価額350億ドルでNVIDIAが出資 売上高は前年比4.5倍、Fortune 100の52社が導入",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51TElfUnUxZGd2SlRHSnhxcGNsU3dPNXF5NVNBbDRDalhDZGtxTS1sVFRaOHhQRERpZU5RdzUzRTV1SzU3SmNOcGZKSGJOZFctWEt0Zg?oc=5",
+   "publisher": "ニコニコニュース",
+   "date": "2026-12-18T17:15:18.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
+   "id": "67d6911397004ede",
+   "sourceId": "others",
+   "title": "Perplexity、モデルを途中で差し替え可能なコーディングエージェント「Perplexity for Engineering」を発表",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zdTk1MFNyaUdKaGJyZWNUNDVtT2VXa3U3S0ZZaWxQUXZ3UHpCUnJTcUhIbDh2MVUwRkktUFRyRUtMaHFYbk15bmZMQXpCd1ZYNXBLQ292aVRrT296NF9LRmxyeWd5eVRINWhpZUN4d1p5WVlE?oc=5",
+   "publisher": "BigGo ファイナンス",
+   "date": "2026-12-18T12:23:32.000Z",
+   "excerpt": "",
+   "image": null,
+   "via": "Google News"
+  },
+  {
    "id": "94dbe9533939855d",
    "sourceId": "others",
    "title": "Perplexity Security: Risks and Best Practices",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ySm5OZlEwTWZYQXEyVmQ4NnQ2VXpNaEIyR2NiOVFUeVBHYUJ1RDFWVzEwNHI1WWY0ZGhybkpGX3pmekxHN1cyd3NxUjNXUGExaFd2M1lHZ2dFcF9YaXdiY3BQYURIUkF3VHoyWFRsajVlb0xP?oc=5",
    "publisher": "Darktrace",
    "date": "2026-12-18T10:04:14.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "4536c0249062a6de",
-   "sourceId": "others",
-   "title": "Perplexity、評価額350億ドルでNVIDIAが出資 売上高は前年比4.5倍、Fortune 100の52社が導入",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEOGhkV3JlNGdPR2FjTHAzVVBCWWk4djRJQkFoaHJvWUhTeDRJZFNWUmpIYmpZS2hSZjZlZ2Jpc2xfYzd3Z3BhOExGaU5zMC1xQXIyb1lQNUxkMUFkWlRBbW84bkhFQlFxXzhXTzYyMGdwZw?oc=5",
-   "publisher": "Infoseek",
-   "date": "2026-12-18T08:45:24.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
@@ -3693,6 +3717,17 @@
    "excerpt": "",
    "image": null,
    "via": "Google News"
+  },
+  {
+   "id": "0e519f71e2909a63",
+   "sourceId": "others",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "publisher": "huggingface.co",
+   "date": "2026-12-18T00:00:00.000Z",
+   "excerpt": "",
+   "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+   "via": "RSS"
   },
   {
    "id": "e7fd36ab1a863f51",
@@ -3952,7 +3987,7 @@
    "publisher": "huggingface.co",
    "date": "2026-12-15T00:00:00.000Z",
    "excerpt": "",
-   "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+   "image": null,
    "via": "RSS",
    "titleOrig": "Introducing Diffusers.js: local image, video and music generation in your browser"
   },
@@ -4030,52 +4065,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSnVjQ3FhMXBLNEl2MUljVjRsUEs1UnJoN0UtbllWaXZRWlRZLXZsdWFYZzFGUUxacnhWR213WWxOUTREUFNmbjZ2M1QxTTB1dkwwME50ZF9taV9LSFgxVDR5by1CWl9lemoxV19wSEduSThHa2QyZ3RNT0Jrd1pvODBlSDFpc1loMmlEVTU3Qm9vQjJ3WkdZeTJucDR1dw?oc=5",
    "publisher": "eSecurity Planet",
    "date": "2026-12-11T08:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "617d19f8a5ae84c1",
-   "sourceId": "others",
-   "title": "スワーム、ソロ、メッセージボード、アーティファクト: スワームに話をさせるとどのような場合に役立ちますか?",
-   "link": "https://huggingface.co/blog/training-swarms-part-2",
-   "publisher": "huggingface.co",
-   "date": "2026-12-11T00:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "RSS",
-   "titleOrig": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
-  },
-  {
-   "id": "2068e665c10c7a44",
-   "sourceId": "others",
-   "title": "Amazon S3 から Hugging Face Buckets へのペタバイト規模のストリーミング コピー",
-   "link": "https://huggingface.co/blog/hf-s3ream",
-   "publisher": "huggingface.co",
-   "date": "2026-12-11T00:00:00.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "RSS",
-   "titleOrig": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
-  },
-  {
-   "id": "e6cdc6e7d1f6ebf3",
-   "sourceId": "others",
-   "title": "Getty Images対Stability AI、英国控訴審でAI側が勝訴 — 「モデルの重みは著作権侵害コピーに当たらない」と裁判所が判断",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QNTVSNTBwTE5UT3BsWFltRVA0OUM2WWVNRXBwU3FrbkYxazhsU1VrMGNIM3NYRWFkZnRMYWVRUFhYWkpVSUctdEJSZ1ZUQUVvQ3VVUktnRmg0aEZmU2Qwd1ZTLWV1NVB5emd2WEl3?oc=5",
-   "publisher": "ai.freelance-job.com",
-   "date": "2026-12-10T23:35:37.000Z",
-   "excerpt": "",
-   "image": null,
-   "via": "Google News"
-  },
-  {
-   "id": "31f67fbed4d3f9c0",
-   "sourceId": "others",
-   "title": "Perplexity、Agent APIにChromiumブラウザー操作機能を追加",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaFZaVXd1alpBTnRBSTNLTDVCenN3QVlidTFyanY5c2JsN01pbWxIYUdvTTluYkJRWk9hQ01UOXFjU2RqLTFmdHNhUXdHTWJTNVpLcFkwMTU4Wmo5dkhXaVhXOHo2ZkZqU1JPeUxmMnFCbnd2S05BUUtYcDdGLTRJbF91S3hvaGJmR1E?oc=5",
-   "publisher": "Unite.AI",
-   "date": "2026-12-10T19:10:02.000Z",
    "excerpt": "",
    "image": null,
    "via": "Google News"
